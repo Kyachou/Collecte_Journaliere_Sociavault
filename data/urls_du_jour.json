@@ -1,5 +1,25 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "Le bras de fer se durcit entre le Niger et ses partenaires pétroliers chinois",
+    "url": "https://x.com/RFIAfrique/status/2127113477621792937",
+    "published_at": "2026-11-29T19:09:47Z"
+  },
+  {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Le ministre senegalais de la Justice, Moussa Sarr, a annoncé la finalisation d'une circulaire demandant aux parquets de traiter les violences basées sur le genre en priorité dès le premier signalement",
+    "url": "https://x.com/RFIAfrique/status/2127030070032179559",
+    "published_at": "2026-11-29T14:09:47Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -15,9 +35,9 @@
     "pays": [
       "NE"
     ],
-    "titre": "#Niger 12 cadavres de militaires sont visibles sur les images de l’EI Sahel de Sanam Wassim Nasr @SimNasr 9h +3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts et b",
+    "titre": "#Niger 12 cadavres de militaires sont visibles sur les images de l’EI Sahel de Sanam Wassim Nasr @SimNasr Nov 28 +3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts",
     "url": "https://x.com/SimNasr/status/2126646724399714741",
-    "published_at": "2026-11-28T12:10:06Z"
+    "published_at": "2026-11-28T12:00:00Z"
   },
   {
     "media": "Wassim Nasr",
@@ -27,17 +47,7 @@
     ],
     "titre": "+3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts et blessés »",
     "url": "https://x.com/SimNasr/status/2126643422522175552",
-    "published_at": "2026-11-28T12:10:06Z"
-  },
-  {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "#Mali JNIM revendique « bataille de la restitution des droits : +40 morts et blessés dans les rangs de l’armée d’occupation russe sur les deux dernières semaines entre Torodo, Léré, Anefis, Molodo, Na",
-    "url": "https://x.com/SimNasr/status/2126453999700209901",
-    "published_at": "2026-11-28T00:10:06Z"
+    "published_at": "2026-11-28T12:00:00Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -114,16 +124,6 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "🇧🇫 Au Burkina Faso, la mine de #Perkoa relance ses activités Le but : renforcer la souveraineté économique et minière du pays",
-    "url": "https://x.com/RTenfrancais/status/2126760537962737912",
-    "published_at": "2026-11-28T20:10:06Z"
-  },
-  {
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
@@ -131,28 +131,28 @@
       "BF",
       "NE"
     ],
-    "titre": "Pour une couverture sanitaire de l'AES, les pays membres doivent mobiliser leurs propres ressources face à la diminution des financements internationaux, selon la spécialiste en santé publique Moussa",
-    "url": "https://x.com/sputnik_afrique/status/2126776141012713699",
-    "published_at": "2026-11-28T20:33:06Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Au Burkina Faso, 20 femmes entrepreneures reçoivent chacune un million de francs CFA pour développer leurs affaires Elles ont été sélectionnées parmi 100 participantes à un programme d'accompagnement",
-    "url": "https://x.com/sputnik_afrique/status/2126753491796554082",
-    "published_at": "2026-11-28T19:10:06Z"
+    "titre": "Quand la France peut envier ses anciennes colonies Alors que l'Hexagone est officiellement entré en récession, les pays de l'AES affichent une croissance soutenue et une intégration accélérée",
+    "url": "https://x.com/sputnik_afrique/status/2127026696696041546",
+    "published_at": "2026-11-29T13:09:47Z"
   },
   {
     "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
+      "NE"
+    ],
+    "titre": "Le gouvernement nigérien a annoncé samedi une série de mesures à l’encontre de la société pétrolière publique chinoise, China National Petroleum Corporation (CNPC), lui reprochant de ne pas avoir réal",
+    "url": "https://x.com/trtafrikaFR/status/2126979502874001443",
+    "published_at": "2026-11-29T10:09:47Z"
+  },
+  {
+    "media": "Anadolu Français",
+    "plateforme": "X",
+    "pays": [
       "SN"
     ],
-    "titre": "Le Musée des Civilisations noires de Dakar commémore (du 26 au 28 novembre) les 70e ans du premier Congrès international des écrivains noirs, organisé à Paris en 1956, avec des échanges sur l’héritage",
-    "url": "https://x.com/trtafrikaFR/status/2126700143592562725",
-    "published_at": "2026-11-28T16:10:06Z"
+    "titre": "(🇸🇦/🇾🇪) La coalition dirigée par l’Arabie saoudite affirme avoir détruit 24 cibles houthies au Yémen 📌 19 cibles servaient aux tirs de missiles et aux lancements de drones, tandis que cinq autres se t",
+    "url": "https://x.com/anadolufrancais/status/2127138325475528987",
+    "published_at": "2026-11-29T20:32:47Z"
   }
 ]
