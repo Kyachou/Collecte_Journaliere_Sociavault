@@ -1,4 +1,7 @@
+# targets_run1_SN.yaml — à copier dans targets.yaml pour ce run (SN) : 132 sources
 targets:
+
+  # ---------- SÉNÉGAL (132) ----------
   - name: "Leral"
     platform: "facebook"
     country_code: "SN"
@@ -18,7 +21,6 @@ targets:
     platform: "facebook"
     country_code: "SN"
     url: "https://www.facebook.com/senegal7officiel"
-
 
   - name: "2STV"
     platform: "facebook"
@@ -45,329 +47,617 @@ targets:
     country_code: "SN"
     url: "https://www.facebook.com/PRDiomaye"
 
-
-  - name: "Koulouba Actu"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/Koulouba1"
-
-  - name: "Mali Actu"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/maliactu"
-
-  - name: "ORTM"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/ortmofficiel"
-
-  - name: "Bamako Bamada"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/Bamada.net"
-
-  
-  - name: "AIB Burkina"
-    platform: "facebook"
-    country_code: "BF"
-    url: "https://www.facebook.com/aib.infos"
-
-  - name: "Sidwaya"
-    platform: "facebook"
-    country_code: "BF"
-    url: "https://www.facebook.com/ESidwaya"
-
-  - name: "BF1 TV"
-    platform: "facebook"
-    country_code: "BF"
-    url: "https://www.facebook.com/BF1TV"
-
-  
-  - name: "RTN"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/rtnniger"
-
-
-  - name: "Studio Kalangou"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/StudioKalangou"
-
-  - name: "Air Info Agadez"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/PAirInfoAgadez"
-
-  - name: "L'Essor"
-    platform: "twitter"
-    country_code: "ML"
-    url: "https://x.com/l_essor"
-
-  - name: "Journal du Mali"
-    platform: "twitter"
-    country_code: "ML"
-    url: "https://x.com/jourdumali"
-
- 
-  - name: "Lefaso.net"
-    platform: "twitter"
-    country_code: "BF"
-    url: "https://x.com/lefaso_net"
-
-  - name: "Burkina 24"
-    platform: "twitter"
-    country_code: "BF"
-    url: "https://x.com/burkina24"
-
-    
-  - name: "Malick Konate"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/malick.konate.56"
-
-  - name: "Quotidien du Mali"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/QuotidienDuMali"
-
-  - name: "Info du Desert"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/infodudesert"
-
-  - name: "Abdoulaye Traore"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/abdoulaye.traore.927980"
-
-  - name: "Kisaitigui"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/Kisaitigui"
-
-  - name: "Cheick Oumar Doumbia"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/CheickOumarDoumbiaCOD"
-
-  - name: "NGTV Officielle"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/ngtvofficielle"
-
-  - name: "Jeremie Dione"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/jeremiedione"
-
-  - name: "Panafricanoste"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/Panafricanoste"
-
-  - name: "Master Infos"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/mastertinfos"
-
-  - name: "Fama Info"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/famainfo"
-
-  - name: "Dicko Oumou"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/dicko.oumou.96"
-
-  - name: "Forces Armees Maliennes"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/LesForcesArmeesMaliennes"
-
-  - name: "Choguel Kokalla Maiga"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/ChoguelKokallaMaiga"
-
-  - name: "Appels Sur L'Actualite"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/AppelsSurLactualite"
-
-  - name: "Niger CNSP"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/Nigercnsp"
-
-  - name: "Mahamadou Moctar"
-    platform: "tiktok"
-    country_code: "NE"
-    url: "https://www.tiktok.com/@mahamadou.moctar61"
-
-  - name: "Ameldadany2"
-    platform: "tiktok"
-    country_code: "NE"
-    url: "https://www.tiktok.com/@ameldadany2"
-
-  - name: "Echos du Niger"
-    platform: "tiktok"
-    country_code: "NE"
-    url: "https://www.tiktok.com/@echos_du_niger"
-
-  - name: "Actu Niger"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/actuniger"
-
-  - name: "Mohamed Yahaya"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/mohamed.yahaya.3"
-
-  - name: "Wadata Radio"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/WadataRadio"
-
-  - name: "KAZA2016"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/KAZA2016"
-
-  - name: "Samira Sabou (Officiel)"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/OfficielSamiraSabou"
-
-  - name: "Tarka Fadama"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/tarka.fadama"
-
-  - name: "Hamid Amadou Ngade"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/hamid.amadoungade"
-
-  - name: "Youssouphe Makhmar Maiga"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=100064853173690"
-
-  - name: "Arouna le sage malien"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=100069582473978"
-
-  - name: "Kamite Media"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=100063983201742"
-
-  - name: "CDR Media"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=100063624447238"
-
-  - name: "La Joie d'Afrique"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=61553098517812"
-
-  - name: "Mali Jolies Dew"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=61565489733828"
-
-  - name: "Free Africa"
-    platform: "facebook"
-    country_code: "ML"
-    url: "https://www.facebook.com/profile.php?id=61552420807255"
-
-  - name: "La Voix de l'AES"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=100057323505032"
-
-  - name: "L'Oeil Nigerien"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=100063485029483"
-
-  - name: "Presi Lota"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=61563239229422"
-
-  - name: "Mu Duba Mu Gani"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=61552513198266"
-
-  - name: "Hamza Malam Oumarou"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=61563450733480"
-
-  - name: "Abdou Pagoui"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/profile.php?id=1330466339"
-
-  - name: "Boubacar Seyni Souley"
-    platform: "facebook"
-    country_code: "NE"
-    url: "https://www.facebook.com/share/19UfRBjyz2"
-
   - name: "Macky Sall"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/Macky_Sall"
- 
+
   - name: "PunchTchineur"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/Nabyleu"
- 
+
   - name: "RTS Senegal"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/RTS1_Senegal"
- 
+
   - name: "Dior Gueye Senegal"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/DiorfallGueye2"
- 
+
   - name: "Pape Ale Niang"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/papealeniang"
- 
+
   - name: "Lady Evah"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/mc_evah"
- 
+
   - name: "Latyr Diouf"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/LatyrDiouff"
- 
+
   - name: "Abdou Toure"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/TontonVert"
- 
+
   - name: "Alioune Tine"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/aliounetine16"
- 
+
   - name: "Demba Gueye"
     platform: "twitter"
     country_code: "SN"
     url: "https://x.com/dembagueye"
- 
+
+  - name: "Bassirou Diomaye Faye – Président de la République"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/PresidenceSenegal"
+
+  - name: "Ahmadou Alhaminou Mohamed Lo – Premier ministre"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/PrimatureSN"
+
+  - name: "Yancoba Dieme – Ministre des Forces armées"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/mfasenegal"
+
+  - name: "Cheikh Diba – Ministre de l’Économie, des Finances et du Plan"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/economiefinances.gouv.sn"
+
+  - name: "Mouhamadou Makhtar Cissé – Ministre de l’Intérieur"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinistereInterieurSenegal"
+
+  - name: "Cheikh Niang – Ministre de l’Intégration Africaine & Affaires Étrangères"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/DiplomatieSN"
+
+  - name: "Me Moussa Sarr – Ministre de la Justice"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinJustsn"
+
+  - name: "Marie Angélique Mame Selbé Diouf – Ministre de la Famille, Action sociale & Solidarités"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinFamilleSN"
+
+  - name: "Boubacar Camara – Ministre Enseignement Supérieur, Recherche & Innovation"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/mesr.sn"
+
+  - name: "El Hadji Abdourahmane Diouf – Ministre de l’Énergie et du Pétrole"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MEPSenegal"
+
+  - name: "Serigne Guèye Diop – Ministre de l’Industrie et du Commerce"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinIndustrieCommerceSN"
+
+  - name: "Cheikh Tidiane Dièye – Ministre de l’Hydraulique et de l’Assainissement"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinHydrauliqueAssainissementSN"
+
+  - name: "Moustapha Mamba Guirassy – Ministre de l’Éducation nationale"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinEducationSN"
+
+  - name: "Ibrahima Sy – Ministre de la Santé et de l’Hygiène publique"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinSanteSN"
+
+  - name: "Moussa Bala Fofana – Ministre Urbanisme, Collectivités & Aménagement"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100064007764751"
+
+  - name: "Déthié Fall – Ministre des Infrastructures"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Infrastructuresn"
+
+  - name: "Bacary Sarr – Ministre Communication & Porte-parole du Gouvernement"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=61586497191990"
+
+  - name: "Alioune Dione – Ministre Microfinance & Économie Sociale et Solidaire"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinMicrofinanceEconomieSocialeSolidaireSN"
+
+  - name: "Cheikhou Oumar Ba – Ministre Agriculture, Souveraineté alimentaire & Élevage"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MASAEsn"
+
+  - name: "Samba Diouf – Ministre des Télécommunications et du Numérique"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MTNsenegal"
+
+  - name: "Mamadou Lamine Diante – Ministre Fonction Publique & Réforme Service Public"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/fonctionpubliqueSn"
+
+  - name: "Djirèye Clotilde Coly – Ministre de la Jeunesse et des Sports"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinJeunesseSportsCultureSN"
+
+  - name: "Alpha Thiam – Ministre Culture, Artisanat & Tourisme"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/ministeredelaculturedelartisanatetdutourisme"
+
+  - name: "Idrissa Samb – Ministre Emploi & Formation professionnelle"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MEFPT"
+
+  - name: "Cheikhou Oumar Seck – Ministre des Mines et de la Géologie"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MMGSENEGAL"
+
+  - name: "Aliou Gori Diouf – Ministre Environnement & Transition Écologique"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinEnvironnementSN"
+
+  - name: "Abdoul Ahad Ndiaye – Ministre des Transports terrestres et aériens"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/MinTransportsSN"
+
+  - name: "Amy Mara – Ministre des Pêches et de l’Économie maritime"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/mpemsenegal"
+
+  - name: "Ousmane Sonko – Président de l'Assemblée nationale"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/assembleesn"
+
+  - name: "Abass Fall – Vice-Président / Député (PASTEF)"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/abassfallofficiel"
+
+  - name: "Guy Marius Sagna – Députée / Bureau Assemblée"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/guymarius.sagna"
+
+  - name: "Abdou Mbow – Député / Président Groupe Parlementaire Takku Wallu"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/abdou.mbow.7509"
+
+  - name: "Macky Sall – Ancien Président de la République"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/prmackysall"
+
+  - name: "Amadou Ba – Ancien Premier ministre / Tête de liste Jamm Ak Njarin"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/amadoubalofficiel"
+
+  - name: "Idrissa Seck – Président Parti Rewmi / Ancien PM"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/idrissaseckpresident"
+
+  - name: "Ville de Dakar"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/VilledeDakar.sn"
+
+  - name: "STV / Sen TV / Zik FM – Télévision Privée / Information Continue"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/sentvtelevision"
+
+  - name: "RTS (Radiodiffusion Télévision Sénégalaise) – Télévision Publique d'État"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/RTS1Senegal"
+
+  - name: "SenePlus – Pure Player / Analyses & Opinions"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/SenePlusTV"
+
+  - name: "Dakaractu – Média d'investigation & Directs TikTok"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/dakaractupointcom"
+
+  - name: "L'Observateur / IGFM – Journal d'information & Web TV"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/IGFMofficiel"
+
+  - name: "Afrikajom Center / Analyste Geopolitique"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/afrikajom"
+
+  - name: "Pape Alé Niang – Journaliste / Chroniqueur Politique"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100050899620625"
+
+  - name: "Madiambal Diagne – Chroniqueur & Analyste Web"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/madiambal.diagne"
+
+  - name: "Y'en a Marre – Mouvement Citoyen / Lutte Corruption"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/YenamarreSenegal"
+
+  - name: "COSYDEP / Forum Civil – Veille Démocratique & Citoyenne"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/ForumCivilSenegal"
+
+  - name: "Chancellerie de France – Ambassade de France au Sénégal"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/franceosenegal"
+
+  - name: "Chancellerie de Russie – Ambassade de la Fédération de Russie"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/ambrus.senegal"
+
+  - name: "US Embassy Dakar – Ambassade des États-Unis au Sénégal"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/usembassysenegal"
+
+  - name: "Afrique Média TV – Chaîne d'information pan-africaine pro-russe"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/afriquemediaTV"
+
+  - name: "RFI Afrique – Radio France Internationale / France 24"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/RFIAfrique"
+
+  - name: "Ahmadou Alhaminou Mohamed Lo"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/alaminoulo"
+
+  - name: "Yancoba Dieme "
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100086211055089"
+
+  - name: "Marie Angélique Mame Selbé Diouf"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/marieangelique.diouf"
+
+  - name: "Boubacar Camara"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/CamouBoubacar"
+
+  - name: "El Hadji Abdourahmane Diouf"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/elhadji.a.diouf"
+
+  - name: "Serigne Guèye Diop"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/SerigneGueyeDiopOfficiel"
+
+  - name: "Cheikh Tidiane Dièye"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Cheikhtdieye"
+
+  - name: "Moustapha Mamba Guirassy"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Moustapha.M.Guirassy"
+
+  - name: "Moussa Bala Fofana"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/moussabala.fofana"
+
+  - name: "Déthié Fall"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Dethiefallsn"
+
+  - name: "Bacary Sarr"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Drbacary"
+
+  - name: "Alioune Dione"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Dr.aliounebadaradione"
+
+  - name: "Mamadou Lamine Diante"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=61555220666876"
+
+  - name: "Djirèye Clotilde Coly"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Djireyeclotildecoly"
+
+  - name: "Alpha Thiam"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=61596479998539"
+
+  - name: "Idrissa Samb"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100063555369808"
+
+  - name: "Cheikhou Oumar Seck"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=61593958714896"
+
+  - name: "Aliou Gori Diouf"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100095212927217"
+
+  - name: "Abdoul Ahad Ndiaye"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/abdoulahadnjaay"
+
+  - name: "Amy Mara"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=61563803660013"
+
+  - name: "El Malick Ndiaye"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/elmaalignjaay"
+
+  - name: "Amadou Ba"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/amadou.ba.376695"
+
+  - name: "Dr Babo Amadou Ba"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/babo.aba.9"
+
+  - name: "Fadilou Keita"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/Ib2014"
+
+  - name: "Cheikh Bara Ndiaye"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100076084621498"
+
+  - name: "Ngagne Demba Toure"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100084704054405"
+
+  - name: "Waly Diouf Bodian"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/profile.php?id=100080931887865"
+
+  - name: "Bassirou Diomaye Faye (X @PR_Diomaye)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/PR_Diomaye"
+
+  - name: "Présidence du Sénégal (X @PR_Senegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/PR_Senegal"
+
+  - name: "Primature_SN (X @PrimatureSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/PrimatureSN"
+
+  - name: "Cheikh Diba (X @mefp_senegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/mefp_senegal"
+
+  - name: "Mouhamadou Makhtar Cissé (X @Min_Interieur)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/Min_Interieur"
+
+  - name: "Cheikh Niang (X @diplomatieSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/diplomatieSN"
+
+  - name: "Marie Angélique Mame Selbé Diouf (X @marieangdiouf)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/marieangdiouf"
+
+  - name: "El Hadji Abdourahmane Diouf (X @drelhadjiAdiouf)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/drelhadjiAdiouf"
+
+  - name: "Ibrahima Sy (X @santegouv_sn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/santegouv_sn"
+
+  - name: "Alioune Dione (X @dr_aliounedione)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/dr_aliounedione"
+
+  - name: "Ousmane Sonko (X @SonkoOfficiel)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/SonkoOfficiel"
+
+  - name: "Ousmane Sonko (X @asssembleesn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/asssembleesn"
+
+  - name: "Abass Fall (X @abassfallsn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/abassfallsn"
+
+  - name: "Guy Marius Sagna (X @GuyMariusSagna)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/GuyMariusSagna"
+
+  - name: "Aissata Tall Sall / Abdou Mbow (X @AbdouMbow)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/AbdouMbow"
+
+  - name: "Amadou Ba (X @amadou_ba_)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/amadou_ba_"
+
+  - name: "Barthélémy Dias (X @BarthelemyDiasO)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/BarthelemyDiasO"
+
+  - name: "Idrissa Seck (X @IdrissaSeck)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/IdrissaSeck"
+
+  - name: "El Malick Ndiaye (X @elmaalignjaay)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/elmaalignjaay"
+
+  - name: "Dr Babo Amadou Ba (X @DrBaboABA)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/DrBaboABA"
+
+  - name: "Seneweb (X @seneweb)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/seneweb"
+
+  - name: "TFM - Télé Futur Médias (X @tfmsenegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/tfmsenegal"
+
+  - name: "STV / Sen TV / Zik FM (X @sentvofficiel)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/sentvofficiel"
+
+  - name: "SenePlus (X @SenePlus)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/SenePlus"
+
+  - name: "Kewoulo (X @kewoulo)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/kewoulo"
+
+  - name: "Dakaractu (X @dakaractu)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/dakaractu"
+
+  - name: "L'Observateur / IGFM (X @igfm_sn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/igfm_sn"
+
+  - name: "Madiambal Diagne (X @MadiambalD)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/MadiambalD"
+
+  - name: "Y'en a Marre (X @yenamarreSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/yenamarreSN"
+
+  - name: "COSYDEP / Forum Civil (X @forumcivilsn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/forumcivilsn"
+
+  - name: "Chancellerie de France (X @FranceAuSenegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/FranceAuSenegal"
+
+  - name: "Chancellerie de Russie (X @EmbaRusseSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/EmbaRusseSN"
+
+  - name: "US Embassy Dakar (X @USEmbassyDakar)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/USEmbassyDakar"
+
+  - name: "RT en français / Sputnik Afrique (X @RTenfrancais)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/RTenfrancais"
+
+  - name: "Afrique Média TV (X @afriquemedia)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/afriquemedia"
