@@ -1,14 +1,25 @@
 [
   {
-    "url": "https://x.com/trtafrikaFR/status/2126700143592562725",
-    "media": "TRT Afrika Français",
+    "url": "https://x.com/RFIAfrique/status/2127113477621792937",
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "Le bras de fer se durcit entre le Niger et ses partenaires pétroliers chinois",
+    "published_at": "2026-11-29T19:09:47Z",
+    "added_at": "2026-11-30T00:16:06.333661+00:00"
+  },
+  {
+    "url": "https://x.com/RFIAfrique/status/2127030070032179559",
+    "media": "RFI Afrique",
     "plateforme": "X",
     "pays": [
       "SN"
     ],
-    "titre": "Le Musée des Civilisations noires de Dakar commémore (du 26 au 28 novembre) les 70e ans du premier Congrès international des écrivains noirs, organisé à Paris en 1956, avec des échanges sur l’héritage",
-    "published_at": "2026-11-28T16:10:06Z",
-    "added_at": "2026-11-29T06:46:40.196448+00:00"
+    "titre": "Le ministre senegalais de la Justice, Moussa Sarr, a annoncé la finalisation d'une circulaire demandant aux parquets de traiter les violences basées sur le genre en priorité dès le premier signalement",
+    "published_at": "2026-11-29T14:09:47Z",
+    "added_at": "2026-11-30T00:16:10.213267+00:00"
   },
   {
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
@@ -19,7 +30,7 @@
     ],
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "published_at": "2024-11-28T12:00:00Z",
-    "added_at": "2026-11-29T21:05:32.062590+00:00"
+    "added_at": "2026-11-30T00:16:13.670836+00:00"
   },
   {
     "url": "https://x.com/SimNasr/status/2126646724399714741",
@@ -28,9 +39,20 @@
     "pays": [
       "NE"
     ],
-    "titre": "#Niger 12 cadavres de militaires sont visibles sur les images de l’EI Sahel de Sanam Wassim Nasr @SimNasr 9h +3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts et b",
-    "published_at": "2026-11-28T12:10:06Z",
-    "added_at": "2026-11-29T21:05:36.125298+00:00"
+    "titre": "#Niger 12 cadavres de militaires sont visibles sur les images de l’EI Sahel de Sanam Wassim Nasr @SimNasr Nov 28 +3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts",
+    "published_at": "2026-11-28T12:00:00Z",
+    "added_at": "2026-11-30T00:16:17.329482+00:00"
+  },
+  {
+    "url": "https://x.com/SimNasr/status/2126643422522175552",
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "+3 #Niger l’EI Sahel diffuse les images de l’attaque de Sanam et revendique « 21 morts et blessés »",
+    "published_at": "2026-11-28T12:00:00Z",
+    "added_at": "2026-11-30T00:16:21.584454+00:00"
   },
   {
     "url": "https://x.com/MENASTREAM/status/2126019120038879399",
@@ -43,7 +65,20 @@
     ],
     "titre": "As a bonus data point, JNIM alone has since June 2024 captured at least 50 drones (conservative estimate), including several equipped with thermal imaging cameras, from state forces in central #Sahel+",
     "published_at": "2026-11-26T12:00:00Z",
-    "added_at": "2026-11-29T21:05:47.328721+00:00"
+    "added_at": "2026-11-30T00:16:32.228571+00:00"
+  },
+  {
+    "url": "https://x.com/NiccolaMilnes/status/2125611531119231433",
+    "media": "MENASTREAM (Héni Nsaibia)",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF",
+      "NE"
+    ],
+    "titre": "Armed with drones costing a few hundred dollars, insurgents in Mali, Burkina Faso, Niger and beyond have robbed government forces of the air superiority they once commanded with fighter jets and attac",
+    "published_at": "2026-11-25T12:00:00Z",
+    "added_at": "2026-11-30T00:16:36.212212+00:00"
   },
   {
     "url": "https://x.com/MENASTREAM/status/2125969849696325856",
@@ -54,7 +89,7 @@
     ],
     "titre": "#Niger: #ISSP attacked the military camp in Sanam this morning",
     "published_at": "2026-11-26T12:00:00Z",
-    "added_at": "2026-11-29T21:05:51.291333+00:00"
+    "added_at": "2026-11-30T00:16:39.588518+00:00"
   },
   {
     "url": "https://x.com/MENASTREAM/status/2108599151734796303",
@@ -65,7 +100,7 @@
     ],
     "titre": "#BurkinaFaso: #ISSP and #JNIM clashed for more than two hours this morning around Intaylalene, Bangao, Deberé, and Soukoundou, in the Tin-Akoff and Oursi departments, Oudalan province",
     "published_at": "2026-10-09T12:00:00Z",
-    "added_at": "2026-11-29T21:05:55.488588+00:00"
+    "added_at": "2026-11-30T00:16:43.527843+00:00"
   },
   {
     "url": "https://x.com/MENASTREAM/status/2081486464978698603",
@@ -76,7 +111,7 @@
     ],
     "titre": "#Niger: Another clash between #JNIM and #ISSP as JNIM claims ambush in the Sambera area, #Dosso region",
     "published_at": "2026-07-26T12:00:00Z",
-    "added_at": "2026-11-29T21:05:59.289056+00:00"
+    "added_at": "2026-11-30T00:16:46.893331+00:00"
   },
   {
     "url": "https://x.com/MENASTREAM/status/2076587629089378735",
@@ -87,21 +122,10 @@
     ],
     "titre": "#BurkinaFaso: #JNIM claimed to have assassinated defector Sadou, named as \"Saad Fada\" and described as a \"khariji [ISSP] commander",
     "published_at": "2026-07-13T12:00:00Z",
-    "added_at": "2026-11-29T21:06:03.121955+00:00"
+    "added_at": "2026-11-30T00:16:50.302127+00:00"
   },
   {
-    "url": "https://x.com/RTenfrancais/status/2126760537962737912",
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "🇧🇫 Au Burkina Faso, la mine de #Perkoa relance ses activités Le but : renforcer la souveraineté économique et minière du pays",
-    "published_at": "2026-11-28T20:10:06Z",
-    "added_at": "2026-11-29T21:06:07.071490+00:00"
-  },
-  {
-    "url": "https://x.com/sputnik_afrique/status/2126776141012713699",
+    "url": "https://x.com/sputnik_afrique/status/2127026696696041546",
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
@@ -109,19 +133,30 @@
       "BF",
       "NE"
     ],
-    "titre": "Pour une couverture sanitaire de l'AES, les pays membres doivent mobiliser leurs propres ressources face à la diminution des financements internationaux, selon la spécialiste en santé publique Moussa",
-    "published_at": "2026-11-28T20:33:06Z",
-    "added_at": "2026-11-29T21:06:11.107455+00:00"
+    "titre": "Quand la France peut envier ses anciennes colonies Alors que l'Hexagone est officiellement entré en récession, les pays de l'AES affichent une croissance soutenue et une intégration accélérée",
+    "published_at": "2026-11-29T13:09:47Z",
+    "added_at": "2026-11-30T00:16:54.196937+00:00"
   },
   {
-    "url": "https://x.com/sputnik_afrique/status/2126753491796554082",
-    "media": "Sputnik Afrique",
+    "url": "https://x.com/trtafrikaFR/status/2126979502874001443",
+    "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
-      "BF"
+      "NE"
     ],
-    "titre": "Au Burkina Faso, 20 femmes entrepreneures reçoivent chacune un million de francs CFA pour développer leurs affaires Elles ont été sélectionnées parmi 100 participantes à un programme d'accompagnement",
-    "published_at": "2026-11-28T19:10:06Z",
-    "added_at": "2026-11-29T21:06:15.258183+00:00"
+    "titre": "Le gouvernement nigérien a annoncé samedi une série de mesures à l’encontre de la société pétrolière publique chinoise, China National Petroleum Corporation (CNPC), lui reprochant de ne pas avoir réal",
+    "published_at": "2026-11-29T10:09:47Z",
+    "added_at": "2026-11-30T00:16:57.744784+00:00"
+  },
+  {
+    "url": "https://x.com/anadolufrancais/status/2127138325475528987",
+    "media": "Anadolu Français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "(🇸🇦/🇾🇪) La coalition dirigée par l’Arabie saoudite affirme avoir détruit 24 cibles houthies au Yémen 📌 19 cibles servaient aux tirs de missiles et aux lancements de drones, tandis que cinq autres se t",
+    "published_at": "2026-11-29T20:32:47Z",
+    "added_at": "2026-11-30T00:17:01.505783+00:00"
   }
 ]
