@@ -13,7 +13,11 @@ PENDING_FILE = os.path.join(DATA_DIR, "pending_posts.json")
 OUTPUT_JSON = os.path.join(
     DATA_DIR,
     f"sociavault_raw{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.json"
-)
+)  # sera remplacé dans main() par le fichier de la collecte en cours (le même pour tous les jobs enchaînés)
+PROGRESS_FILE = os.path.join(DATA_DIR, "progression.json")   # où en est la collecte en cours
+SEEN_FILE = os.path.join(DATA_DIR, "posts_vus.json")         # posts déjà traités (anti-doublons)
+RESUME_MAX_AGE_HOURS = 20   # une collecte non terminée est reprise si elle a démarré il y a moins de 20 h
+SEEN_KEEP_DAYS = 3          # on oublie les posts vus il y a plus de 3 jours (ils sont de toute façon > 24 h)
 
 SOCIAVAULT_API_KEY = os.environ.get("SOCIAVAULT_API_KEY")
 
@@ -52,10 +56,10 @@ MAX_REPLY_PAGES = 100
 
 # --- Watchdog de durée globale ---
 # IMPORTANT : cette valeur doit rester INFÉRIEURE au "timeout-minutes" du step
-# correspondant dans cron_collecte.yml (260 min pour ce script), sinon GitHub
+# correspondant dans cron_collecte.yml (335 min pour ce script), sinon GitHub
 # tue le process de force avant que le watchdog n'ait pu s'arrêter proprement.
 # (anciennement RUN_TIME_BUDGET_HOURS = 5.33, trop élevé par rapport au timeout YAML)
-RUN_TIME_BUDGET_HOURS = 250 / 60  # 4h10 (250 min)
+RUN_TIME_BUDGET_HOURS = 320 / 60  # 5h20 (320 min) PAR JOB (timeout-minutes du step = 335 dans le yml)
 MAX_RUNTIME_SECONDS = RUN_TIME_BUDGET_HOURS * 3600
 
 # --- NOUVEAU : seuil de faible engagement pour le nettoyage du pending ---
@@ -191,6 +195,54 @@ def save_corpus(corpus):
         json.dump(corpus, f, ensure_ascii=False, indent=2)
 
 
+SEEN_POSTS = {}   # {"facebook:123": "2026-12-01T21:00:00+00:00"}
+
+
+def seen_key(platform, post):
+    pid = get_post_id(post) or get_post_url(post) or ""
+    return f"{'twitter' if platform == 'x' else platform}:{pid}"
+
+
+def load_seen():
+    try:
+        with open(SEEN_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return {}
+    limit = now_utc() - timedelta(days=SEEN_KEEP_DAYS)
+    out = {}
+    for k, v in (data.items() if isinstance(data, dict) else []):
+        dt = parse_datetime(v)
+        if dt and dt >= limit:
+            out[k] = v
+    return out
+
+
+def save_seen():
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(SEEN_FILE, "w", encoding="utf-8") as f:
+        json.dump(SEEN_POSTS, f, ensure_ascii=False, indent=1)
+
+
+def load_progress():
+    try:
+        with open(PROGRESS_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else None
+    except Exception:
+        return None
+
+
+def save_progress(progress):
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
+        json.dump(progress, f, ensure_ascii=False, indent=1)
+
+
+def target_id(target):
+    return f"{str(target.get('platform', '')).lower()}|{target.get('name', '')}|{target.get('url') or ''}"
+
+
 def pending_key(item):
     post = item.get("post", item)
     post_id = get_post_id(post)
@@ -240,6 +292,7 @@ def extract_posts_from_response(response):
 
 def get_facebook_recent_posts(page_url):
     endpoint = f"{BASE_URL}/scrape/facebook/profile/posts"
+    max_old = MAX_OLD_CONSECUTIVE
     recent_posts = []
     cursor = None
     page_num = 1
@@ -250,6 +303,9 @@ def get_facebook_recent_posts(page_url):
     print(f"    Recherche des posts depuis {cutoff.isoformat()}")
 
     while page_num <= MAX_FACEBOOK_PAGES:
+        if runtime_budget_exceeded():
+            print("    Budget de temps atteint — arrêt de la recherche de posts.")
+            break
         params = {"url": page_url}
         if cursor:
             params["cursor"] = cursor
@@ -299,8 +355,8 @@ def get_facebook_recent_posts(page_url):
             if not cursor:
                 print("    Aucun cursor suivant.")
                 break
-            if old_consecutive >= MAX_OLD_CONSECUTIVE:
-                print(f"    {MAX_OLD_CONSECUTIVE} posts anciens consécutifs rencontrés.")
+            if old_consecutive >= max_old:
+                print(f"    {max_old} posts anciens consécutifs rencontrés.")
                 print("    Arrêt de la pagination Facebook.")
                 break
             page_num += 1
@@ -759,12 +815,20 @@ def process_item(post, target_name, target_url, platform, pending, target_data):
         print("       Pas d'URL → ignoré")
         return
 
+    skey = seen_key(platform, post)
+    if skey in SEEN_POSTS:
+        print("       Déjà traité lors d'un run précédent → ignoré (anti-doublon)")
+        return
+
     post["_target_url"] = target_url
 
     print("       Récupération des commentaires (1ère capture)")
     comments = fetch_comments_for(platform, post)
     if comments is None:
         comments = []
+    if runtime_budget_exceeded():
+        print("       Budget de temps atteint pendant ce post → non enregistré, il sera refait au job suivant")
+        return
     count = len(comments)
     print(f"       {count} commentaire(s)/réponse(s) récupéré(s)")
     detail_key = "post_details" if platform == "facebook" else "tweet_details"
@@ -783,6 +847,8 @@ def process_item(post, target_name, target_url, platform, pending, target_data):
         add_to_pending(pending, post, target_name, platform, target_url, country_code)
         print(f"       ≤{INITIAL_DIRECT_THRESHOLD} commentaires → mis en pending "
               f"(vérification unique au prochain run)")
+    SEEN_POSTS[skey] = now_utc().isoformat()
+    save_seen()
 
 
 def get_or_create_target_data(corpus, target_name, platform, target_url, country_code):
@@ -902,16 +968,9 @@ def process_facebook_target(target, pending, corpus):
 
     if not url:
         print("    URL Facebook absente")
-        return
+        return True
 
-    target_data = {
-        "target_name": name,
-        "platform": "facebook",
-        "target_url": url,
-        "country_code": country_code,
-        "posts_collectes": []
-    }
-    corpus.append(target_data)  # NOUVEAU : ajouté dès le départ pour être sauvegardable en continu
+    target_data = get_or_create_target_data(corpus, name, "facebook", url, country_code)
 
     posts = get_facebook_recent_posts(url)
     print(f"\n    {len(posts)} post(s) de moins de 24h.")
@@ -921,7 +980,7 @@ def process_facebook_target(target, pending, corpus):
             print(" Budget de temps global atteint — arrêt propre avant la fin de cette cible.")
             save_pending(pending)
             save_corpus(corpus)
-            return
+            return False
 
         process_item(post=post, target_name=name, target_url=url,
                       platform="facebook", pending=pending, target_data=target_data)
@@ -929,6 +988,7 @@ def process_facebook_target(target, pending, corpus):
         save_pending(pending)
         save_corpus(corpus)
         time.sleep(SLEEP_BETWEEN_REQUESTS)
+    return not runtime_budget_exceeded()
 
 
 def process_twitter_target(target, pending, corpus):
@@ -943,16 +1003,9 @@ def process_twitter_target(target, pending, corpus):
 
     if not url:
         print("    URL Twitter absente")
-        return
+        return True
 
-    target_data = {
-        "target_name": name,
-        "platform": platform,
-        "target_url": url,
-        "country_code": country_code,
-        "posts_collectes": []
-    }
-    corpus.append(target_data)  # NOUVEAU : ajouté dès le départ pour être sauvegardable en continu
+    target_data = get_or_create_target_data(corpus, name, platform, url, country_code)
 
     raw_tweets = get_twitter_recent_tweets(url)
     print(f"\n    {len(raw_tweets)} tweet(s) récupéré(s) au total (avant filtre 24h).")
@@ -966,7 +1019,7 @@ def process_twitter_target(target, pending, corpus):
             print(" Budget de temps global atteint — arrêt propre avant la fin de cette cible.")
             save_pending(pending)
             save_corpus(corpus)
-            return
+            return False
 
         process_item(post=tweet, target_name=name, target_url=url,
                       platform=platform, pending=pending, target_data=target_data)
@@ -974,6 +1027,7 @@ def process_twitter_target(target, pending, corpus):
         save_pending(pending)
         save_corpus(corpus)
         time.sleep(SLEEP_BETWEEN_REQUESTS)
+    return not runtime_budget_exceeded()
 
 
 def main():
@@ -989,6 +1043,7 @@ def main():
     print(f"Budget de temps global : {MAX_RUNTIME_SECONDS / 3600:.1f}h")
     print("====================================================")
 
+    global OUTPUT_JSON, SEEN_POSTS
     os.makedirs(DATA_DIR, exist_ok=True)
 
     if os.path.exists(YAML_PATH):
@@ -996,22 +1051,56 @@ def main():
     else:
         alternative_yaml = os.path.join(DATA_DIR, "targets.yaml")
         targets = load_targets(alternative_yaml) if os.path.exists(alternative_yaml) else []
-
     print(f"\n {len(targets)} cible(s) trouvée(s).")
+
+    SEEN_POSTS = load_seen()
+    print(f" {len(SEEN_POSTS)} post(s) déjà vus (anti-doublons).")
+
+    # ---- Reprise d'une collecte commencée par un job précédent (même fichier de sortie)
+    progress = load_progress()
+    resume = False
+    if progress and not progress.get("complete"):
+        started = parse_datetime(progress.get("started_at"))
+        out = progress.get("output_file")
+        if started and out and os.path.exists(os.path.join(DATA_DIR, out)) \
+                and now_utc() - started < timedelta(hours=RESUME_MAX_AGE_HOURS):
+            resume = True
+    if resume:
+        OUTPUT_JSON = os.path.join(DATA_DIR, progress["output_file"])
+        with open(OUTPUT_JSON, "r", encoding="utf-8") as f:
+            corpus = json.load(f)
+        print(f" REPRISE de la collecte du {progress['started_at']} -> {OUTPUT_JSON}")
+        print(f"   {len(progress.get('done_targets', []))} cible(s) déjà terminée(s) sur {len(targets)}")
+    elif progress and progress.get("complete") and os.environ.get("CHAINED_JOB") == "1" \
+            and (parse_datetime(progress.get("started_at")) or now_utc()) > now_utc() - timedelta(hours=RESUME_MAX_AGE_HOURS):
+        # job 2 ou 3 de la chaîne : la collecte a déjà été terminée par le job précédent
+        print(" Collecte déjà terminée par un job précédent : rien à faire.")
+        return
+    else:
+        OUTPUT_JSON = os.path.join(DATA_DIR, f"sociavault_raw{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.json")
+        corpus = []
+        progress = {"started_at": now_utc().isoformat(), "output_file": os.path.basename(OUTPUT_JSON),
+                    "done_targets": [], "pending_done": False, "complete": False}
+        print(f" NOUVELLE collecte -> {OUTPUT_JSON}")
+    save_progress(progress)
 
     pending = load_pending()
     print(f"⏳ {len(pending)} post(s) déjà en attente.")
 
-    corpus = []
-
-    process_pending(pending, corpus)
-    save_pending(pending)
-    save_corpus(corpus)
+    if not progress.get("pending_done"):
+        process_pending(pending, corpus)
+        save_pending(pending)
+        save_corpus(corpus)
+        if not runtime_budget_exceeded():
+            progress["pending_done"] = True
+            save_progress(progress)
 
     if runtime_budget_exceeded():
         print(" Budget de temps atteint après le traitement du pending — collecte de nouveaux posts sautée.")
     else:
         for idx, target in enumerate(targets, 1):
+            if target_id(target) in progress["done_targets"]:
+                continue
             if runtime_budget_exceeded():
                 print(" Budget de temps global atteint — arrêt propre avant de traiter les cibles restantes.")
                 break
@@ -1021,19 +1110,32 @@ def main():
 
             print()
             print("----------------------------------------------------")
-            print(f" {name} ({platform})")
+            print(f" [{idx}/{len(targets)}] {name} ({platform})")
 
+            finished = True
             if platform == "facebook":
-                process_facebook_target(target, pending, corpus)
+                finished = process_facebook_target(target, pending, corpus)
             elif platform in ("twitter", "x"):
-                process_twitter_target(target, pending, corpus)
+                finished = process_twitter_target(target, pending, corpus)
             else:
-                print(f" Plateforme inconnue : {platform}")
+                print(f" Plateforme ignorée par ce script : {platform}")
 
             save_pending(pending)
             save_corpus(corpus)
+            if finished:
+                progress["done_targets"].append(target_id(target))
+                save_progress(progress)
             time.sleep(SLEEP_BETWEEN_REQUESTS)
 
+    all_done = all(target_id(t) in progress["done_targets"] for t in targets)
+    if all_done and progress.get("pending_done"):
+        progress["complete"] = True
+        progress["finished_at"] = now_utc().isoformat()
+        print(" Toutes les cibles sont traitées : collecte COMPLÈTE.")
+    else:
+        restantes = len([t for t in targets if target_id(t) not in progress["done_targets"]])
+        print(f" Collecte INCOMPLÈTE : {restantes} cible(s) restante(s), à reprendre au job suivant.")
+    save_progress(progress)
     save_pending(pending)
     save_corpus(corpus)
 

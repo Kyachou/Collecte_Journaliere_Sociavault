@@ -2,22 +2,25 @@ name: Collecte Sociavault quotidienne
 
 on:
   schedule:
-    # Tous les jours à 22h00 UTC (= 23h00 ou 00h00 en France selon l'heure d'été/hiver)
-    - cron: "0 22 * * *"
+    - cron: "0 22 * * *"   # tous les jours à 22h00 UTC
   workflow_dispatch:
-    # Ajoute un bouton "Run workflow" dans l'onglet Actions de GitHub,
-    # pour lancer manuellement sans attendre le lendemain matin.
 
 permissions:
-  contents: write   # nécessaire pour que le job puisse recommitter data/
+  contents: write
 
+# 3 jobs enchaînés (max 5h20 de collecte chacun, limite GitHub = 6h par job).
+# Ils écrivent dans UN SEUL fichier sociavault_raw...json : data/progression.json
+# mémorise les cibles déjà faites et le job suivant reprend là où l'autre s'est arrêté.
+# La collecte TikTok / internationale n'est plus lancée ici.
 jobs:
-  collecte:
+  collecte1:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 350
     steps:
-      - name: Récupérer le code du repo
+      - name: Récupérer le code ET les données les plus récentes (main)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Installer Python
         uses: actions/setup-python@v5
@@ -27,22 +30,93 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
-      - name: Lancer la collecte
-        timeout-minutes: 260   # watchdog du script = 250 min (4h10)
-        continue-on-error: true   # NOUVEAU : un timeout/échec ici ne bloque plus les steps suivants
+      - name: Lancer la collecte (partie 1/3)
+        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
+        continue-on-error: true
         env:
           SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
         run: python collecte.py
 
-      - name: Lancer la collecte internationale
-        timeout-minutes: 70    # watchdog du script international = 60 min
-        continue-on-error: true   # NOUVEAU : idem
+      - name: Sauvegarder les résultats dans le repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --quiet --cached || git commit -m "Collecte automatique (partie 1/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
+          done
+
+  collecte2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    needs: collecte1
+    if: always()   # on enchaîne même si le job précédent a échoué ou été coupé
+    steps:
+      - name: Récupérer le code ET les données les plus récentes (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer la collecte (partie 2/3)
+        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
+        continue-on-error: true
         env:
           SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
-        run: python collecte_international.py
+          CHAINED_JOB: "1"
+        run: python collecte.py
+
+      - name: Sauvegarder les résultats dans le repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --quiet --cached || git commit -m "Collecte automatique (partie 2/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
+          done
+
+  collecte3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    needs: collecte2
+    if: always()   # on enchaîne même si le job précédent a échoué ou été coupé
+    steps:
+      - name: Récupérer le code ET les données les plus récentes (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      - name: Lancer la collecte (partie 3/3)
+        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
+        continue-on-error: true
+        env:
+          SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
+          CHAINED_JOB: "1"
+        run: python collecte.py
 
       - name: Uploader le corpus vers Google Drive
-        if: always()   # NOUVEAU : on tente l'upload même si une collecte précédente a échoué/timeout
+        if: always()
         env:
           GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
           GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
@@ -50,12 +124,14 @@ jobs:
           GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
         run: python drive_upload.py
 
-      - name: Sauvegarder les résultats dans le repo (corpus + pending)
-        if: always()   # NOUVEAU : garantit le commit/push même si tout le reste a échoué,
-                        # pour ne jamais perdre les données déjà collectées avant un incident
+      - name: Sauvegarder les résultats dans le repo
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --quiet --cached || git commit -m "Collecte automatique du $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          git diff --quiet --cached || git commit -m "Collecte automatique (partie 3/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
+          done
