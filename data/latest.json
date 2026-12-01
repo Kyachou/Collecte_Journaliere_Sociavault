@@ -3,21 +3,13 @@
     "media": "RFI Afrique",
     "plateforme": "X",
     "pays": [
-      "SN"
-    ],
-    "titre": "Didier Badji et Fulbert Sambou, deux militaires sénégalais portés disparu dans des circonstances encore non éclaircies puis declarés morts en 2022 sont encore dans les mémoires",
-    "url": "https://x.com/RFIAfrique/status/2127467983438000557",
-    "published_at": "2026-11-30T19:10:29Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
+      "ML",
+      "BF",
       "NE"
     ],
-    "titre": "Trois mois de détention au secret pour notre confrère Moussa Kaka au Niger",
-    "url": "https://x.com/RFIAfrique/status/2127422673462477013",
-    "published_at": "2026-11-30T16:10:29Z"
+    "titre": "Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
+    "url": "https://x.com/RFIAfrique/status/2127830353150869783",
+    "published_at": "2026-12-01T19:10:30Z"
   },
   {
     "media": "Le Monde Afrique",
@@ -33,31 +25,25 @@
     "media": "Wassim Nasr",
     "plateforme": "X",
     "pays": [
-      "ML"
-    ],
-    "titre": "#Mali les forces russes bombardées à Sofara probablement pour les fixer Wassim Nasr @SimNasr 3h #Mali le JNIM revendique le contrôle de la caserne de Djenné 3 16 3",
-    "url": "https://x.com/SimNasr/status/2127451756783112652",
-    "published_at": "2026-11-30T18:10:29Z"
-  },
-  {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "#Mali le JNIM revendique le contrôle de la caserne de Djenné",
-    "url": "https://x.com/SimNasr/status/2127450046996390156",
-    "published_at": "2026-11-30T18:10:29Z"
-  },
-  {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
+      "ML",
+      "BF",
       "NE"
     ],
-    "titre": "#Niger les dessous de la prise en otage d'un ressortissant saoudien et du business d'otages au Sahel, pourquoi Benghazi accepte de jouer les intermédiaires, quelles sont les particularités entre l'EI",
-    "url": "https://x.com/SimNasr/status/2127442589070614831",
-    "published_at": "2026-11-30T17:10:29Z"
+    "titre": "195 millions d’euros… RFI Afrique @RFIAfrique 2h Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
+    "url": "https://x.com/SimNasr/status/2127868617173971101",
+    "published_at": "2026-12-01T20:54:30Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF",
+      "NE"
+    ],
+    "titre": "Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
+    "url": "https://x.com/RFIAfrique/status/2127830353150869783",
+    "published_at": "2026-12-01T19:10:30Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -134,15 +120,33 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
+    "media": "RT en français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "🇸🇳🔴 82e anniversaire du massacre de Thiaroye : Bassirou Diomaye Faye réclame toutes les archives de #Paris Au #Sénégal, le 82e anniversaire du massacre des tirailleurs sénégalais par l'armée coloniale",
+    "url": "https://x.com/RTenfrancais/status/2127856761407467832",
+    "published_at": "2026-12-01T20:10:30Z"
+  },
+  {
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
-      "ML",
-      "BF",
       "NE"
     ],
-    "titre": "Quand la France peut envier ses anciennes colonies Alors que l'Hexagone est officiellement entré en récession, les pays de l'AES affichent une croissance soutenue et une intégration accélérée",
-    "url": "https://x.com/sputnik_afrique/status/2127026696696041546",
-    "published_at": "2026-11-29T12:00:00Z"
+    "titre": "Journée de la Liberté de la presse au Niger: \"Les journalistes doivent être outillés et comprendre leur mission\", souligne Abdoul Aziz Ibrahim, président de l'association Pour célébrer cette journée,",
+    "url": "https://x.com/sputnik_afrique/status/2127833105772015633",
+    "published_at": "2026-12-01T19:10:30Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Des stars comme Franck Ribéry, Robert Pirès, Modou Lô, Dimitri Payet et Ciryl Gane ont joué au football avec des enfants, peu avant un match de gala prévu mardi au stade Léopold-Sédar-Senghor de Dakar",
+    "url": "https://x.com/trtafrikaFR/status/2127855252628201476",
+    "published_at": "2026-12-01T20:10:30Z"
   }
 ]
