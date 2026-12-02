@@ -1,17 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML",
-      "BF",
-      "NE"
-    ],
-    "titre": "Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
-    "url": "https://x.com/RFIAfrique/status/2127830353150869783",
-    "published_at": "2026-12-01T19:10:30Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -29,9 +17,9 @@
       "BF",
       "NE"
     ],
-    "titre": "195 millions d’euros… RFI Afrique @RFIAfrique 2h Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
+    "titre": "195 millions d’euros… RFI Afrique @RFIAfrique Dec 1 Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
     "url": "https://x.com/SimNasr/status/2127868617173971101",
-    "published_at": "2026-12-01T20:54:30Z"
+    "published_at": "2026-12-01T12:00:00Z"
   },
   {
     "media": "Wassim Nasr",
@@ -43,7 +31,27 @@
     ],
     "titre": "Depuis que le Burkina Faso, le Mali et le Niger sont dirigés par des régimes militaires, les relations avec plusieurs pays d’Europe se sont tendues",
     "url": "https://x.com/RFIAfrique/status/2127830353150869783",
-    "published_at": "2026-12-01T19:10:30Z"
+    "published_at": "2026-12-01T12:00:00Z"
+  },
+  {
+    "media": "Thomas Dietrich",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Ayant définitivement perdu toute déontologie, @RFI jubile d’avoir identifié la source sénégalaise qui a balancé des documents militaires français à un compte pro-russe",
+    "url": "https://x.com/thomasdietrich0/status/2128090322144047163",
+    "published_at": "2026-12-02T12:10:24Z"
+  },
+  {
+    "media": "Thomas Dietrich",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Un compte lié à la Russie a dévoilé ces derniers jours, sur les réseaux sociaux, des documents confidentiels à propos de la coopération militaire entre le Sénégal et la France",
+    "url": "https://x.com/RFIAfrique/status/2128026666354032910",
+    "published_at": "2026-12-02T08:10:24Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -125,19 +133,21 @@
     "pays": [
       "SN"
     ],
-    "titre": "🇸🇳🔴 82e anniversaire du massacre de Thiaroye : Bassirou Diomaye Faye réclame toutes les archives de #Paris Au #Sénégal, le 82e anniversaire du massacre des tirailleurs sénégalais par l'armée coloniale",
-    "url": "https://x.com/RTenfrancais/status/2127856761407467832",
-    "published_at": "2026-12-01T20:10:30Z"
+    "titre": "🔴#Sénégal : Bargny plongée dans le deuil après la mort de plus de 200 migrants au large de la Mauritanie Le Sénégal est sous le choc après la mort de plus de 200 migrants au large de la #Mauritanie",
+    "url": "https://x.com/RTenfrancais/status/2128232740667752451",
+    "published_at": "2026-12-02T21:01:24Z"
   },
   {
-    "media": "Sputnik Afrique",
+    "media": "RT en français",
     "plateforme": "X",
     "pays": [
+      "ML",
+      "BF",
       "NE"
     ],
-    "titre": "Journée de la Liberté de la presse au Niger: \"Les journalistes doivent être outillés et comprendre leur mission\", souligne Abdoul Aziz Ibrahim, président de l'association Pour célébrer cette journée,",
-    "url": "https://x.com/sputnik_afrique/status/2127833105772015633",
-    "published_at": "2026-12-01T19:10:30Z"
+    "titre": "🇪🇺🌍Neuf pays européens appellent à relancer la coopération avec l’#AES Après des années de tensions, plusieurs pays européens tentent de renouer le dialogue avec les États du #Sahel",
+    "url": "https://x.com/RTenfrancais/status/2128225191880802484",
+    "published_at": "2026-12-02T20:31:24Z"
   },
   {
     "media": "TRT Afrika Français",
@@ -145,8 +155,20 @@
     "pays": [
       "SN"
     ],
-    "titre": "Des stars comme Franck Ribéry, Robert Pirès, Modou Lô, Dimitri Payet et Ciryl Gane ont joué au football avec des enfants, peu avant un match de gala prévu mardi au stade Léopold-Sédar-Senghor de Dakar",
-    "url": "https://x.com/trtafrikaFR/status/2127855252628201476",
-    "published_at": "2026-12-01T20:10:30Z"
+    "titre": "Au Sénégal, certaines des rivalités politiques les plus marquantes sont nées au sein même des alliances et des amitiés",
+    "url": "https://x.com/trtafrikaFR/status/2128203120945623423",
+    "published_at": "2026-12-02T19:10:24Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF",
+      "NE"
+    ],
+    "titre": "Des pays européens estiment que les évolutions diplomatiques récentes offrent une occasion de reprendre le dialogue avec les autorités sahéliennes, après la nomination de la représentante spéciale de",
+    "url": "https://x.com/trtafrikaFR/status/2128164932034167283",
+    "published_at": "2026-12-02T17:10:24Z"
   }
 ]
