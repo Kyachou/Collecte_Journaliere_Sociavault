@@ -54,23 +54,31 @@ def get_drive_service():
 
 def find_latest_corpus_file(pattern_name):
     """
-    Trouve le fichier le plus récent correspondant au motif donné
-    dans data/, en se basant sur sa date de MODIFICATION réelle sur disque
-    (pas sur un tri alphabétique du nom de fichier) : un tri alphabétique
-    est fragile dès qu'un fichier au nommage légèrement différent traîne
-    dans data/ (ex. un vieux sociavault_raw_complet_*.json issu d'une
-    fusion desactivee depuis -- son "_" se classe apres les chiffres d'une
-    date, donc un tri alphabetique le faisait ressortir comme "le plus
-    recent" a tort).
-    Retourne None si aucun fichier ne correspond (au lieu de lever une
-    erreur) : avec plusieurs sources à fusionner, l'absence de l'une
-    d'elles ne doit pas empêcher de traiter les autres.
+    Trouve le fichier corpus à envoyer sur Drive.
+
+    1) Pour le corpus principal (sociavault_raw*.json) : on prend EXACTEMENT le fichier
+       de la collecte en cours, indiqué par data/progression.json ("output_file").
+       (Un tri par date de modification n'est pas fiable : après un git checkout, tous
+       les fichiers ont la même date, et le motif sociavault_raw*.json attrape aussi
+       les vieux sociavault_raw_complet_*.json et sociavault_raw_international*.json.)
+    2) Sinon : on se limite aux fichiers dont le nom est "<préfixe>AAAA-MM-JJ_HH-MM-SS.json"
+       et on prend le plus récent PAR LE NOM (la date est dans le nom).
     """
-    pattern = os.path.join(DATA_DIR, pattern_name)
-    files = glob.glob(pattern)
+    import re
+    if pattern_name == "sociavault_raw*.json":
+        try:
+            with open(os.path.join(DATA_DIR, "progression.json"), "r", encoding="utf-8") as f:
+                out = json.load(f).get("output_file")
+            if out and os.path.exists(os.path.join(DATA_DIR, out)):
+                return os.path.join(DATA_DIR, out)
+        except Exception:
+            pass
+    prefix = pattern_name.split("*")[0]
+    rx = re.compile(re.escape(prefix) + r"\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}\.json$")
+    files = [f for f in glob.glob(os.path.join(DATA_DIR, pattern_name)) if rx.search(os.path.basename(f))]
     if not files:
         return None
-    files.sort(key=os.path.getmtime)
+    files.sort(key=os.path.basename)
     return files[-1]
 
 
