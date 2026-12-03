@@ -2,7 +2,7 @@ name: Collecte Sociavault quotidienne
 
 on:
   schedule:
-    - cron: "0 22 * * *"   # tous les jours à 22h00 UTC
+    - cron: "0 16 * * *"   # tous les jours à 22h00 UTC
   workflow_dispatch:
 
 permissions:
