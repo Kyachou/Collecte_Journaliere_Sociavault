@@ -1,37 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Le Burkina Faso, l'un des principaux producteurs d'or du continent africain, va se retirer de l'Initiative pour la transparence dans les industries extractives (ITIE), a annoncé Ouagadougou qui reproc",
-    "url": "https://x.com/RFIAfrique/status/2128872353484476794",
-    "published_at": "2026-12-04T16:10:58Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML",
-      "BF",
-      "NE"
-    ],
-    "titre": "Une pratique culturelle typique d’Afrique de l'Ouest fait son entrée au patrimoine immatériel de l'Unesco, dont le comité intergouvernemental s’est réuni à Xiamen, en Chine",
-    "url": "https://x.com/RFIAfrique/status/2128857149828657526",
-    "published_at": "2026-12-04T15:10:58Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "Au Mali, la localité de Tonka, dans la région de Tombouctou, est sous blocus du Jnim, lié à al Qaïda, depuis le 28 novembre",
-    "url": "https://x.com/RFIAfrique/status/2128842012833067142",
-    "published_at": "2026-12-04T14:10:58Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -42,16 +10,6 @@
     "published_at": "2024-11-28T12:00:00Z"
   },
   {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "#Mali JNIM revendique le contrôle d’un poste militaire à Kalana ce matin View media View media 1 7 31 6",
-    "url": "https://x.com/SimNasr/status/2128796556824350885",
-    "published_at": "2026-12-04T11:10:58Z"
-  },
-  {
     "media": "Thomas Dietrich",
     "plateforme": "X",
     "pays": [
@@ -59,7 +17,7 @@
     ],
     "titre": "#MALI / #MAURITANIE : LA BASE MILITAIRE CACHÉE DANS LE DÉSERT Révélations sur une base militaire cachée dans le désert mauritanien, à 150 kilomètres de la frontière malienne",
     "url": "https://x.com/thomasdietrich0/status/2128921343987224988",
-    "published_at": "2026-12-04T19:10:58Z"
+    "published_at": "2026-12-04T12:00:00Z"
   },
   {
     "media": "Thomas Dietrich",
@@ -161,30 +119,60 @@
     "pays": [
       "ML"
     ],
-    "titre": "📢 Les forces armées maliennes et l’Africa Corps du ministère russe de la Défense ont mené des frappes aériennes contre des combattants dans deux régions",
-    "url": "https://x.com/RTenfrancais/status/2128942415595667911",
-    "published_at": "2026-12-04T20:10:58Z"
+    "titre": "🇲🇱La Cour suprême du #Mali entame son année judiciaire avec une nouvelle composition",
+    "url": "https://x.com/RTenfrancais/status/2129309835921375524",
+    "published_at": "2026-12-05T20:21:16Z"
   },
   {
-    "media": "Sputnik Africa",
+    "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
       "ML",
-      "BF",
       "NE"
     ],
-    "titre": "🇧🇮⚖️ Burundi's 2017 withdrawal from the ICC over sovereignty concerns did not end impunity but merely shifted it, international law expert Lachaï Roï Niyomwungere told Sputnik Africa",
-    "url": "https://x.com/sputnik_africa/status/2128955752882835644",
-    "published_at": "2026-12-04T20:53:58Z"
+    "titre": "Le dossier libyen dans l'affaire Sarkozy illustre le système néocolonial français, un exemple de \"Françafrique\", selon Laurent Brayard, reporter de guerre français Ce système, mis en place par Paris a",
+    "url": "https://x.com/sputnik_afrique/status/2129312856348778939",
+    "published_at": "2026-12-05T20:33:16Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN",
+      "ML"
+    ],
+    "titre": "Le Sénégal avance sur le projet de nouvelle ligne ferroviaire Dakar–Tambacounda Sa longueur atteindra 565 km, embranchements compris, selon le ministère des Transports du Sénégal",
+    "url": "https://x.com/sputnik_afrique/status/2129290206918705261",
+    "published_at": "2026-12-05T19:10:16Z"
   },
   {
     "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
-      "NE"
+      "BF"
     ],
-    "titre": "Nine European countries urging the EU to resume civil society support in the Alliance of Sahel States are untrustworthy, Nigerien expert Harouna Illiassou told Sputnik Africa",
-    "url": "https://x.com/sputnik_africa/status/2128945435066675431",
-    "published_at": "2026-12-04T20:12:58Z"
+    "titre": "Burkina Faso withdrew from the Extractive Industries Transparency Initiative since the organization was not doing its job, Malian blogger Ibou Sy told Sputnik",
+    "url": "https://x.com/sputnik_africa/status/2129289200038195455",
+    "published_at": "2026-12-05T19:10:16Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "La finale de la CAN de beach soccer sera un nouveau duel de Lions entre le Sénégal et le Maroc, dimanche, à Saly à 80 km de Dakar Les Marocains se sont qualifiés vendredi en battant en demi-finale le",
+    "url": "https://x.com/trtafrikaFR/status/2129304957761249323",
+    "published_at": "2026-12-05T20:10:16Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Le Sénégal, vainqueur de la Coupe d’Afrique des Nations, a déposé une réclamation auprès de la Confédération africaine de football (CAF) après que les joueurs du Maroc, l’équipe qu’il a battue en fina",
+    "url": "https://x.com/trtafrikaFR/status/2129206734623318035",
+    "published_at": "2026-12-05T14:10:16Z"
   }
 ]
