@@ -3,11 +3,12 @@
     "media": "RFI Afrique",
     "plateforme": "X",
     "pays": [
-      "SN"
+      "SN",
+      "ML"
     ],
-    "titre": "Des centaines de personnes ont marché dimanche 6 décembre à Dakar pour réclamer un meilleur accès aux visas pour l'Union européenne",
-    "url": "https://x.com/RFIAfrique/status/2129672534329081988",
-    "published_at": "2026-12-06T20:23:26Z"
+    "titre": "Le Sénégal s’est imposé ce lundi 7 décembre lors du quarts de finale face au Mali après une séance de tirs au but (2-2 /5-6 TAB )",
+    "url": "https://x.com/RFIAfrique/status/2130019800684609860",
+    "published_at": "2026-12-07T20:09:56Z"
   },
   {
     "media": "Le Monde Afrique",
@@ -18,6 +19,16 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali le JNIM revendique « le bombardement aux mortiers de la base russe d’Aguelhok - Kidal » View media 2 2 33 5",
+    "url": "https://x.com/SimNasr/status/2129986719126602022",
+    "published_at": "2026-12-07T18:09:56Z"
   },
   {
     "media": "Thomas Dietrich",
@@ -122,25 +133,5 @@
     "titre": "#BurkinaFaso: #JNIM claimed to have assassinated defector Sadou, named as \"Saad Fada\" and described as a \"khariji [ISSP] commander",
     "url": "https://x.com/MENASTREAM/status/2076587629089378735",
     "published_at": "2026-07-13T12:00:00Z"
-  },
-  {
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "⚫️ Le Premier ministre burkinabè a reçu Nicola #Pontara, directeur de division du Groupe de la Banque mondiale pour les pays du #Sahel 03:43 80",
-    "url": "https://x.com/RTenfrancais/status/2129678515360645352",
-    "published_at": "2026-12-06T20:46:26Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Top 10 des pays africains où l'humain et la nature prospèrent le mieux ensemble: 🇧🇯 Bénin - 2e place mondiale, 🇧🇫 Burkina Faso - 8e, 🇬🇶 Guinée équatoriale -12e, 🇨🇫 République centrafricaine - 13e, 🇳🇦",
-    "url": "https://x.com/sputnik_afrique/status/2129675244030038481",
-    "published_at": "2026-12-06T20:33:26Z"
   }
 ]
