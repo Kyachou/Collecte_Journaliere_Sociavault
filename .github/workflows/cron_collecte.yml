@@ -2,22 +2,25 @@ name: Collecte Sociavault quotidienne
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # tous les jours à 22h00 UTC
+    # 16h00 UTC = 17h00 à Paris en hiver (18h en été : passer à "0 15 * * *" au changement d'heure)
+    - cron: "0 21 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# 3 jobs enchaînés (max 5h20 de collecte chacun, limite GitHub = 6h par job).
-# Ils écrivent dans UN SEUL fichier sociavault_raw...json : data/progression.json
-# mémorise les cibles déjà faites et le job suivant reprend là où l'autre s'est arrêté.
-# La collecte TikTok / internationale n'est plus lancée ici.
+# 5 jobs "collecte" lancés EN MÊME TEMPS : chacun traite 1 cible sur 5 (max 5h20), puis un job "fusion"
+# rassemble tout dans UN SEUL fichier sociavault_raw...json, l'envoie sur Drive et le pousse dans le repo.
 jobs:
-  collecte1:
+  collecte:
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    strategy:
+      fail-fast: false          # un morceau qui plante n'arrête pas les autres
+      matrix:
+        shard: [0, 1, 2, 3, 4]
     steps:
-      - name: Récupérer le code ET les données les plus récentes (main)
+      - name: Récupérer le code et les données
         uses: actions/checkout@v4
         with:
           ref: main
@@ -30,32 +33,43 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
-      - name: Lancer la collecte (partie 1/3)
-        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
+      - name: Lancer la collecte (morceau ${{ matrix.shard }} / 5)
+        timeout-minutes: 335     # le script s'arrête de lui-même à 5h20
         continue-on-error: true
         env:
           SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
+          SHARD_COUNT: "5"
+          SHARD_INDEX: ${{ matrix.shard }}
         run: python collecte.py
 
-      - name: Sauvegarder les résultats dans le repo
+      - name: Garder le résultat du morceau
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-shard-${{ matrix.shard }}
+          path: data/shards/raw_shard${{ matrix.shard }}.json
+          retention-days: 3
+          if-no-files-found: warn
+
+      - name: Sauvegarder l'état du morceau (pending, posts vus)
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --quiet --cached || git commit -m "Collecte automatique (partie 1/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3; do
+          git add data/shards/pending_${{ matrix.shard }}.json data/shards/seen_${{ matrix.shard }}.json data/shards/progress_${{ matrix.shard }}.json || true
+          git diff --quiet --cached || git commit -m "Etat morceau ${{ matrix.shard }}/5 du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && break
-            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
+            echo "Push échoué (essai $i/5), nouvelle tentative..."; sleep $((RANDOM % 15 + 5))
           done
 
-  collecte2:
+  fusion:
+    needs: collecte
+    if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 350
-    needs: collecte1
-    if: always()   # on enchaîne même si le job précédent a échoué ou été coupé
+    timeout-minutes: 60
     steps:
-      - name: Récupérer le code ET les données les plus récentes (main)
+      - name: Récupérer le code
         uses: actions/checkout@v4
         with:
           ref: main
@@ -68,52 +82,15 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
-      - name: Lancer la collecte (partie 2/3)
-        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
-        continue-on-error: true
-        env:
-          SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
-          CHAINED_JOB: "1"
-        run: python collecte.py
-
-      - name: Sauvegarder les résultats dans le repo
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --quiet --cached || git commit -m "Collecte automatique (partie 2/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3; do
-            git pull --rebase origin main && git push && break
-            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
-          done
-
-  collecte3:
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    needs: collecte2
-    if: always()   # on enchaîne même si le job précédent a échoué ou été coupé
-    steps:
-      - name: Récupérer le code ET les données les plus récentes (main)
-        uses: actions/checkout@v4
+      - name: Télécharger les morceaux
+        uses: actions/download-artifact@v4
         with:
-          ref: main
+          pattern: raw-shard-*
+          path: data/shards_in
+          merge-multiple: true
 
-      - name: Installer Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Installer les dépendances
-        run: pip install -r requirements.txt
-
-      - name: Lancer la collecte (partie 3/3)
-        timeout-minutes: 335   # le script s'arrête de lui-même à 5h20 (320 min)
-        continue-on-error: true
-        env:
-          SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
-          CHAINED_JOB: "1"
-        run: python collecte.py
+      - name: Fusionner en un seul fichier
+        run: python merge_shards.py data/shards_in 5
 
       - name: Uploader le corpus vers Google Drive
         if: always()
@@ -124,14 +101,15 @@ jobs:
           GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
         run: python drive_upload.py
 
-      - name: Sauvegarder les résultats dans le repo
+      - name: Sauvegarder le fichier fusionné dans le repo
         if: always()
         run: |
+          rm -rf data/shards_in
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --quiet --cached || git commit -m "Collecte automatique (partie 3/3) du $(date -u +'%Y-%m-%d %H:%M UTC')"
-          for i in 1 2 3; do
+          git add data/sociavault_raw*.json data/progression.json
+          git diff --quiet --cached || git commit -m "Collecte fusionnée du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && break
-            echo "Push échoué (essai $i/3), nouvelle tentative..."; sleep 5
+            echo "Push échoué (essai $i/5), nouvelle tentative..."; sleep 10
           done

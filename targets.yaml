@@ -2083,3 +2083,89 @@ targets:
     platform: "twitter"
     country_code: "TG"
     url: "https://x.com/USEmbassyLome"
+
+  # --- Comptes TikTok ajoutés le 07/12 (ignorés par collecte.py) ---
+  - name: "Général de Brigade Abdourahamane Tiani"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@cnsp_niger"
+
+  - name: "Tele Sahel / ORTN"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@telesahel_officiel"
+
+  - name: "Pulse Sénégal"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@pulsesenegal"
+
+  - name: "Abass Fall"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@abass_fall"
+
+  - name: "Seneweb"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@seneweb_officiel"
+
+  - name: "Actu-TV-SénégalSN"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@actu_tv_senegal"
+
+  - name: "Capitaine Ibrahim Traoré compte d'info non officiel"
+    platform: "tiktok"
+    country_code: "BF"
+    url: "https://www.tiktok.com/@king.captain.ibr"
+
+  - name: "RTB Télévision Burkina"
+    platform: "tiktok"
+    country_code: "BF"
+    url: "https://www.tiktok.com/@rtbtiktok"
+
+  - name: "Burkina Info AES.BF-NE-ML"
+    platform: "tiktok"
+    country_code: "BF"
+    url: "https://www.tiktok.com/@burkina.infos.aes"
+
+  - name: "Thomas Boni Yayi"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@dr.boniyayi"
+
+  - name: "Bénin TV SRTB"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@benintvsrtb"
+
+  - name: "Charles Blé Goudé Compte fan"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@presiblegoude"
+
+  - name: "RTI 1 / RTI 2 / RTI Info"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@rtiinfo"
+
+  - name: "NCI"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@nouvellechaineivoirienne"
+
+  - name: "Life TV"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@lifetvofficiel"
+
+  - name: "ORTM Mali"
+    platform: "tiktok"
+    country_code: "ML"
+    url: "https://www.tiktok.com/@ortmmali1"
+
+  - name: "Faure Gnassingbé"
+    platform: "tiktok"
+    country_code: "TG"
+    url: "https://www.tiktok.com/@fegnassingbe"

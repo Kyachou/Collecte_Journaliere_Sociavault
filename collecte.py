@@ -17,6 +17,10 @@ OUTPUT_JSON = os.path.join(
 PROGRESS_FILE = os.path.join(DATA_DIR, "progression.json")   # où en est la collecte en cours
 SEEN_FILE = os.path.join(DATA_DIR, "posts_vus.json")         # posts déjà traités (anti-doublons)
 RESUME_MAX_AGE_HOURS = 20   # une collecte non terminée est reprise si elle a démarré il y a moins de 20 h
+SHARD_COUNT = int(os.environ.get("SHARD_COUNT", "0") or 0)    # >0 : mode "morceaux en parallèle"
+SHARD_INDEX = int(os.environ.get("SHARD_INDEX", "0") or 0)    # numéro de ce morceau (0 .. SHARD_COUNT-1)
+SHARD_MODE = SHARD_COUNT > 0
+SHARD_DIR = os.path.join(DATA_DIR, "shards")
 SEEN_KEEP_DAYS = 3          # on oublie les posts vus il y a plus de 3 jours (ils sont de toute façon > 24 h)
 
 SOCIAVAULT_API_KEY = os.environ.get("SOCIAVAULT_API_KEY")
@@ -1043,7 +1047,7 @@ def main():
     print(f"Budget de temps global : {MAX_RUNTIME_SECONDS / 3600:.1f}h")
     print("====================================================")
 
-    global OUTPUT_JSON, SEEN_POSTS
+    global OUTPUT_JSON, SEEN_POSTS, PENDING_FILE, SEEN_FILE, PROGRESS_FILE
     os.makedirs(DATA_DIR, exist_ok=True)
 
     if os.path.exists(YAML_PATH):
@@ -1053,11 +1057,44 @@ def main():
         targets = load_targets(alternative_yaml) if os.path.exists(alternative_yaml) else []
     print(f"\n {len(targets)} cible(s) trouvée(s).")
 
+    shard_output = None
+    if SHARD_MODE:
+        # Chaque morceau traite 1 cible sur SHARD_COUNT (répartition stable, pays mélangés) et a
+        # ses PROPRES fichiers d'état : les jobs parallèles ne se marchent donc pas dessus dans git.
+        old_pending, old_seen = PENDING_FILE, SEEN_FILE
+        os.makedirs(SHARD_DIR, exist_ok=True)
+        # Attribution STABLE (hash du nom+lien) : ajouter ou retirer une cible dans targets.yaml ne
+        # déplace pas les autres d'un morceau à l'autre (sinon leurs posts "déjà vus" seraient perdus).
+        import hashlib
+        mine = [t for t in targets
+                if int(hashlib.md5(target_id(t).encode("utf-8")).hexdigest(), 16) % SHARD_COUNT == SHARD_INDEX]
+        my_keys = {(str(t.get("name")), str(t.get("platform", "")).lower()) for t in mine}
+        PENDING_FILE = os.path.join(SHARD_DIR, f"pending_{SHARD_INDEX}.json")
+        SEEN_FILE = os.path.join(SHARD_DIR, f"seen_{SHARD_INDEX}.json")
+        PROGRESS_FILE = os.path.join(SHARD_DIR, f"progress_{SHARD_INDEX}.json")
+        shard_output = os.path.join(SHARD_DIR, f"raw_shard{SHARD_INDEX}.json")
+        # 1er passage : on reprend l'ancien état commun (anti-doublons complet, pending de MES cibles)
+        if not os.path.exists(SEEN_FILE) and os.path.exists(old_seen):
+            import shutil
+            shutil.copy(old_seen, SEEN_FILE)
+        if not os.path.exists(PENDING_FILE) and os.path.exists(old_pending):
+            try:
+                with open(old_pending, "r", encoding="utf-8") as f:
+                    old = json.load(f)
+                keep = [it for it in old if (str(it.get("target_name")), str(it.get("platform", "")).lower()) in my_keys]
+                with open(PENDING_FILE, "w", encoding="utf-8") as f:
+                    json.dump(keep, f, ensure_ascii=False, indent=2)
+                print(f" Pending repris de l'ancien fichier commun : {len(keep)} post(s) de ce morceau.")
+            except Exception as e:
+                print(f" Ancien pending illisible ({e}) : on repart sans.")
+        targets = mine
+        print(f" MODE MORCEAU {SHARD_INDEX + 1}/{SHARD_COUNT} : {len(targets)} cible(s) pour ce job.")
+
     SEEN_POSTS = load_seen()
     print(f" {len(SEEN_POSTS)} post(s) déjà vus (anti-doublons).")
 
     # ---- Reprise d'une collecte commencée par un job précédent (même fichier de sortie)
-    progress = load_progress()
+    progress = None if SHARD_MODE else load_progress()
     resume = False
     if progress and not progress.get("complete"):
         started = parse_datetime(progress.get("started_at"))
@@ -1077,7 +1114,7 @@ def main():
         print(" Collecte déjà terminée par un job précédent : rien à faire.")
         return
     else:
-        OUTPUT_JSON = os.path.join(DATA_DIR, f"sociavault_raw{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.json")
+        OUTPUT_JSON = shard_output or os.path.join(DATA_DIR, f"sociavault_raw{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.json")
         corpus = []
         progress = {"started_at": now_utc().isoformat(), "output_file": os.path.basename(OUTPUT_JSON),
                     "done_targets": [], "pending_done": False, "complete": False}
