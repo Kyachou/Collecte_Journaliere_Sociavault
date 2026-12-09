@@ -3,12 +3,43 @@
     "media": "RFI Afrique",
     "plateforme": "X",
     "pays": [
-      "SN",
       "ML"
     ],
-    "titre": "Au Mali, dix personnes ont été tuées à l'entrée de Sévaré, ville collée à Mopti, dans le centre du Mali, lorsque leur camion a sauté sur un engin explosif",
-    "url": "https://x.com/RFIAfrique/status/2130382200310751412",
-    "published_at": "2026-12-08T20:10:01Z"
+    "titre": "Au Mali, le journaliste Chahana Takiou a été libéré ce matin (mercredi) après avoir passé six mois derrière les barreaux",
+    "url": "https://x.com/RFIAfrique/status/2130759652124061950",
+    "published_at": "2026-12-09T20:22:40Z"
+  },
+  {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Le Rassemblement des travailleurs du Sénégal annonce avoir déposé, lundi 7 décembre, auprès du procureur de Dakar, une plainte pour licenciement abusif, abus de pouvoir et mise en danger de la vie d'a",
+    "url": "https://x.com/RFIAfrique/status/2130744586817384644",
+    "published_at": "2026-12-09T20:05:40Z"
+  },
+  {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "L’équipe U17 du Sénégal va disputer sa toute première demi-finale de Coupe du monde face à l’Espagne ce jeudi 10 décembre à partir de 13h TU",
+    "url": "https://x.com/RFIAfrique/status/2130729483950817608",
+    "published_at": "2026-12-09T19:05:40Z"
+  },
+  {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF",
+      "NE"
+    ],
+    "titre": "Faut-il reprendre le dialogue avec les régimes militaires du Burkina Faso, du Mali et du Niger ? Neuf États membres de l’Union européenne le réclament",
+    "url": "https://x.com/RFIAfrique/status/2130714388508069926",
+    "published_at": "2026-12-09T18:05:40Z"
   },
   {
     "media": "Le Monde Afrique",
@@ -130,28 +161,29 @@
     "pays": [
       "SN"
     ],
-    "titre": "💬🇸🇳 Souleymane Guèye, délégué général du FRAPP au #Sénégal, analyse les inégalités mondiales d’accès à l’eau potable et les risques de conflits liés à cette ressource stratégique",
-    "url": "https://x.com/RTenfrancais/status/2130407076694483008",
-    "published_at": "2026-12-08T21:01:01Z"
+    "titre": "🌍VOIR L’AFRIQUE 🇸🇳 Du plastique jeté au mobilier durable : l’Odyssée de #Dakar Ce numéro de Voir l’Afrique explore une initiative locale de recyclage des déchets plastiques à Dakar, au #Sénégal",
+    "url": "https://x.com/RTenfrancais/status/2130761906545995943",
+    "published_at": "2026-12-09T20:31:40Z"
   },
   {
-    "media": "TRT Afrika Français",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "Le groupe sénégalais Sonatel a annoncé lundi avoir acquis 35 % du capital de Comium Gambia Ltd",
-    "url": "https://x.com/trtafrikaFR/status/2130347076156342344",
-    "published_at": "2026-12-08T17:10:01Z"
-  },
-  {
-    "media": "TRT Afrika Français",
+    "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
       "ML"
     ],
-    "titre": "Le Général Oumar Diarra, ministre délégué auprès du ministre de la Défense du Mali s’est confié à TRT en marge du 2e salon de la défense et de la sécurité BAMEX organisé en novembre à Bamako 03:48 302",
-    "url": "https://x.com/trtafrikaFR/status/2130331569877565840",
-    "published_at": "2026-12-08T16:10:01Z"
+    "titre": "🇲🇱 Mali's Dozo Hunters Join Forces With Army to Fight Banditry Five suspected bandits were arrested early this week on the Sélingué-Ouéléssébougou axis in the southwest, local media reported",
+    "url": "https://x.com/sputnik_africa/status/2130744036331823429",
+    "published_at": "2026-12-09T20:05:40Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "NE"
+    ],
+    "titre": "La Fondation Maarif de Türkiye continue de promouvoir l’accès à l’éducation au-delà des frontières, jusque sur une île au cœur du fleuve Niger, à Bamako, au Mali 02:13 1 251",
+    "url": "https://x.com/trtafrikaFR/status/2130709056142618935",
+    "published_at": "2026-12-09T17:05:40Z"
   }
 ]
