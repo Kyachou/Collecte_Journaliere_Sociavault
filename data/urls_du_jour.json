@@ -1,47 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "Au Mali, le journaliste Chahana Takiou a été libéré ce matin (mercredi) après avoir passé six mois derrière les barreaux",
-    "url": "https://x.com/RFIAfrique/status/2130759652124061950",
-    "published_at": "2026-12-09T20:22:40Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "Le Rassemblement des travailleurs du Sénégal annonce avoir déposé, lundi 7 décembre, auprès du procureur de Dakar, une plainte pour licenciement abusif, abus de pouvoir et mise en danger de la vie d'a",
-    "url": "https://x.com/RFIAfrique/status/2130744586817384644",
-    "published_at": "2026-12-09T20:05:40Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "L’équipe U17 du Sénégal va disputer sa toute première demi-finale de Coupe du monde face à l’Espagne ce jeudi 10 décembre à partir de 13h TU",
-    "url": "https://x.com/RFIAfrique/status/2130729483950817608",
-    "published_at": "2026-12-09T19:05:40Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML",
-      "BF",
-      "NE"
-    ],
-    "titre": "Faut-il reprendre le dialogue avec les régimes militaires du Burkina Faso, du Mali et du Niger ? Neuf États membres de l’Union européenne le réclament",
-    "url": "https://x.com/RFIAfrique/status/2130714388508069926",
-    "published_at": "2026-12-09T18:05:40Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -50,6 +8,27 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali JNIM revendique une attaque contre une patrouille « de l’armée d’occupation russe à Tonka hier soir » View media 2 25 4",
+    "url": "https://x.com/SimNasr/status/2131041732955414649",
+    "published_at": "2026-12-10T15:05:25Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF"
+    ],
+    "titre": "L’EI Sahel revendique « + 150 morts dans les rangs de la milice apostate d’al-Qaeda [JNIM] » dont « 100 dans la région de Tombouctou 50 dans région de Sebha [Burkina Faso] le 29 novembre » View media",
+    "url": "https://x.com/SimNasr/status/2131040186700034520",
+    "published_at": "2026-12-10T15:05:25Z"
   },
   {
     "media": "Thomas Dietrich",
@@ -156,34 +135,33 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "🌍VOIR L’AFRIQUE 🇸🇳 Du plastique jeté au mobilier durable : l’Odyssée de #Dakar Ce numéro de Voir l’Afrique explore une initiative locale de recyclage des déchets plastiques à Dakar, au #Sénégal",
-    "url": "https://x.com/RTenfrancais/status/2130761906545995943",
-    "published_at": "2026-12-09T20:31:40Z"
-  },
-  {
-    "media": "Sputnik Africa",
+    "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
       "ML"
     ],
-    "titre": "🇲🇱 Mali's Dozo Hunters Join Forces With Army to Fight Banditry Five suspected bandits were arrested early this week on the Sélingué-Ouéléssébougou axis in the southwest, local media reported",
-    "url": "https://x.com/sputnik_africa/status/2130744036331823429",
-    "published_at": "2026-12-09T20:05:40Z"
+    "titre": "Poutine et les élites russes \"n'ont jamais eu l'intention d'attaquer l'Europe\", souligne Abdoulaye Diallo, président du Réseau des communicateurs, bloggeurs et activistes professionnels du Mali C'est",
+    "url": "https://x.com/sputnik_afrique/status/2131117245917012196",
+    "published_at": "2026-12-10T20:05:25Z"
   },
   {
     "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
-      "ML",
+      "BF"
+    ],
+    "titre": "Le président ghanéen John Mahama est arrivé jeudi à Ouagadougou où il a été accueilli par son homologue Ibrahim Traoré",
+    "url": "https://x.com/trtafrikaFR/status/2131090032429510892",
+    "published_at": "2026-12-10T19:05:25Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
       "NE"
     ],
-    "titre": "La Fondation Maarif de Türkiye continue de promouvoir l’accès à l’éducation au-delà des frontières, jusque sur une île au cœur du fleuve Niger, à Bamako, au Mali 02:13 1 251",
-    "url": "https://x.com/trtafrikaFR/status/2130709056142618935",
-    "published_at": "2026-12-09T17:05:40Z"
+    "titre": "Avec le lancement de la première production industrielle d’or de la Niger Türkiye Mining Company à Tillabéri, le 10 décembre 2026, le Niger et la Türkiye franchissent une nouvelle étape dans leur coop",
+    "url": "https://x.com/trtafrikaFR/status/2131049679047586234",
+    "published_at": "2026-12-10T16:05:25Z"
   }
 ]
