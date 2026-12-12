@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-11T10:54:57.369213+00:00",
+ "started_at": "2026-12-12T10:58:37.571363+00:00",
  "output_file": "raw_shard4.json",
  "done_targets": [
   "facebook|Dakarbuzz|https://www.facebook.com/Dakarbuzz",
@@ -74,8 +74,39 @@
   "facebook|Amadou Coulibaly (AMS) – Ministre de la Communication & Porte-parole du Gouvernement|https://www.facebook.com/communicationci",
   "facebook|Nassénéba Touré – Ministre de la Femme, de la Famille et de l'Enfant|https://www.facebook.com/civ.mffe",
   "facebook|Kandia Camara – Présidente du Sénat|https://www.facebook.com/SenatCI",
-  "facebook|RTI 1 / RTI 2 / RTI Info – Radiodiffusion Télévision Ivoirienne (Télé publique)|https://www.facebook.com/RTIOfficiel"
+  "facebook|RTI 1 / RTI 2 / RTI Info – Radiodiffusion Télévision Ivoirienne (Télé publique)|https://www.facebook.com/RTIOfficiel",
+  "facebook|Life TV – Chaîne Privée Divertissement & Débats|https://www.facebook.com/LifeTVCI",
+  "facebook|Linfodrome – Portail d'information numéro 1 en CI|https://www.facebook.com/Linfodrome",
+  "facebook|7info – Média d'actualités & Web TV|https://www.facebook.com/7info.ci",
+  "facebook|Chancellerie de France Abidjan – Ambassade de France en Côte d'Ivoire|https://www.facebook.com/AmbaFranceCI",
+  "facebook|Anne Désirée Ouloto|https://www.facebook.com/anneoulotoofficiel",
+  "facebook|Françoise Remarck|https://www.facebook.com/profile.php?id=100087615534359",
+  "facebook|Souleymane Diarrassouba|https://www.facebook.com/SouleymaneDiarrassoubaOfficiel",
+  "facebook|Laurent Tchagba|https://www.facebook.com/LaurentTchagba",
+  "facebook|Myss Belmonde Dogo|https://www.facebook.com/BelmondeDogo",
+  "twitter|Robert Beugré Mambé (X @PrimatureCI)|https://x.com/PrimatureCI",
+  "twitter|Linfodrome (X @Linfodrome)|https://x.com/Linfodrome",
+  "twitter|Abidjan.net (X @abidjan_net)|https://x.com/abidjan_net",
+  "twitter|Koaci.com (X @koaci)|https://x.com/koaci",
+  "facebook|Romuald Wadagni – Ministre d'État chargé de l'Économie et des Finances|https://www.facebook.com/MEFbenin",
+  "facebook|Aurélie Adam Soulé Zoumarou – Ministre du Numérique et de la Digitalisation|https://www.facebook.com/innovationbenin",
+  "facebook|Shadiya Assouman – Ministre de l'Industrie et du Commerce|https://www.facebook.com/commercebenin",
+  "facebook|Paul Hounkpè – Président du Parti FCBE (Force Cauris pour un Bénin Émergent)|https://www.facebook.com/profile.php?id=100068260210379",
+  "facebook|US Embassy Cotonou – Ambassade des États-Unis au Bénin|https://www.facebook.com/usembassybenin",
+  "facebook|Abdoulaye Bio Tchané|https://www.facebook.com/abiotchane.org",
+  "facebook|Éric Houndété|https://www.facebook.com/EricHoundeteOfficiel",
+  "facebook|Jacques Ayadji|https://www.facebook.com/JacquesAyadjiOfficiel",
+  "facebook|Faure Gnassingbé – Président de la République|https://www.facebook.com/PresidenceTG",
+  "facebook|Robert Dussey – Ministre des Affaires Étrangères, de l'Intégration Régionale & des Togolais de l'Extérieur|https://www.facebook.com/DiplomatieTogo",
+  "facebook|Rose Kayi Mivedor – Ministre du Commerce, de l'Artisanat et de la Consommation Locale|https://www.facebook.com/CommercegouvTg",
+  "twitter|Yawa Kouigan (X @YawaKouigan)|https://x.com/YawaKouigan",
+  "twitter|Chancellerie de France Lomé (X @FranceauTogo)|https://x.com/FranceauTogo",
+  "twitter|US Embassy Lomé (X @USEmbassyLome)|https://x.com/USEmbassyLome",
+  "tiktok|Général de Brigade Abdourahamane Tiani|https://www.tiktok.com/@cnsp_niger",
+  "tiktok|Capitaine Ibrahim Traoré compte d'info non officiel|https://www.tiktok.com/@king.captain.ibr",
+  "tiktok|RTB Télévision Burkina|https://www.tiktok.com/@rtbtiktok"
  ],
  "pending_done": true,
- "complete": false
+ "complete": true,
+ "finished_at": "2026-12-12T14:51:46.849259+00:00"
 }
