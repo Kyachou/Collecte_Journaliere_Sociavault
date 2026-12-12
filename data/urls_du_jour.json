@@ -1,5 +1,15 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "BF"
+    ],
+    "titre": "Ce 13 décembre, cela fait 28 ans que le journaliste Norbert Zongo a été brûlé vif à Sapouy, avec trois de ses compagnons",
+    "url": "https://x.com/RFIAfrique/status/2131710937266589770",
+    "published_at": "2026-12-12T12:05:20Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -15,7 +25,7 @@
     "pays": [
       "ML"
     ],
-    "titre": "#Mali JNIM revendique une attaque contre une patrouille « de l’armée d’occupation russe à Tonka hier soir » View media 2 5 45 8",
+    "titre": "#Mali JNIM revendique une attaque contre une patrouille « de l’armée d’occupation russe à Tonka hier soir » View media 2 6 50 9",
     "url": "https://x.com/SimNasr/status/2131041732955414649",
     "published_at": "2026-12-10T12:00:00Z"
   },
@@ -120,30 +130,78 @@
     "pays": [
       "BF"
     ],
-    "titre": "🇧🇫 Le Burkina Faso célèbre son 66e anniversaire d’indépendance avec un grand défilé militaire Cet événement rassemble 15",
-    "url": "https://x.com/sputnik_afrique/status/2131464534338760834",
-    "published_at": "2026-12-11T19:05:46Z"
+    "titre": "Parade de Ouagadougou: des blindés \"made in Burkina\", 15 aéronefs, des drones et des systèmes de défense inédits",
+    "url": "https://x.com/sputnik_afrique/status/2131784985665208398",
+    "published_at": "2026-12-12T17:05:20Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "Au Niger, une nouvelle production d'or a démarré: le budget de l'État recevra près de 100 millions de dollars sur quatre ans 📍 Site de Dargol, dans la région de Tillabéri, sud-ouest du pays",
+    "url": "https://x.com/sputnik_afrique/status/2131857121251840388",
+    "published_at": "2026-12-12T21:03:20Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "🇲🇱 Un nouveau convoi de 527 citernes arrive à Bamako, selon les autorités Ils ont été escortés tôt le matin par les FAMa \"malgré le froid\", a souligné la Direction générale du commerce, de la consomma",
+    "url": "https://x.com/sputnik_afrique/status/2131842021581258867",
+    "published_at": "2026-12-12T20:05:20Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "BF"
+    ],
+    "titre": "📹 Journées du médecin burkinabè: le Faso sur le chemin de la souveraineté sanitaire 🇧🇫 Des événements sont organisés dans ce pays du Sahel du 10 au 12 décembre pour discuter des perspectives de la méd",
+    "url": "https://x.com/sputnik_afrique/status/2131834471553048747",
+    "published_at": "2026-12-12T20:05:20Z"
   },
   {
     "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
-      "ML",
-      "BF",
       "NE"
     ],
-    "titre": "Between Algeria and Morocco, AES Chooses Sovereignty: Nigerien Activist Sahel nations must avoid being drawn into the diplomatic rivalry between Algeria and Morocco, Nigerien activist Gamatie Mahamado",
-    "url": "https://x.com/sputnik_africa/status/2131454467661033960",
-    "published_at": "2026-12-11T19:05:46Z"
+    "titre": "Russia's offer to develop African nuclear energy through local training and fuel reprocessing sounds like a \"song of liberation\" from neocolonialism, Nigerien entrepreneur Alassane Aboubakar told Sput",
+    "url": "https://x.com/sputnik_africa/status/2131837239822881091",
+    "published_at": "2026-12-12T20:05:20Z"
   },
   {
-    "media": "TRT Afrika Français",
+    "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
-      "BF"
+      "ML"
     ],
-    "titre": "À Ouagadougou, le Président Ibrahim Traoré a assisté à un défilé militaire marquant ce vendredi, le 66eme anniversaire de l’accession à la souveraineté nationale du Burkina Faso",
-    "url": "https://x.com/trtafrikaFR/status/2131403643408511088",
-    "published_at": "2026-12-11T15:05:46Z"
+    "titre": "▶️ Russian Africa Corps Drones Destroy Terrorist Camp in Mali: Reports 00:00 3 119",
+    "url": "https://x.com/sputnik_africa/status/2131827173711565268",
+    "published_at": "2026-12-12T19:05:20Z"
+  },
+  {
+    "media": "Sputnik Africa",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "🇳🇪 Niger's new Center for Aviation Medicine will eliminate the need for flight crews to travel abroad for medical exams,⁢ Nigerien political scientist Mourtala Mahamane Guimba told Sputnik Africa",
+    "url": "https://x.com/sputnik_africa/status/2131817107176165472",
+    "published_at": "2026-12-12T19:05:20Z"
+  },
+  {
+    "media": "Anadolu Français",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "🌐 Araghchi attendu au Niger pour une réunion avec des pays du Sahel 🔗v",
+    "url": "https://x.com/anadolufrancais/status/2131830193685942689",
+    "published_at": "2026-12-12T20:05:20Z"
   }
 ]
