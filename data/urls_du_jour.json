@@ -1,15 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Ce 13 décembre, cela fait 28 ans que le journaliste Norbert Zongo a été brûlé vif à Sapouy, avec trois de ses compagnons",
-    "url": "https://x.com/RFIAfrique/status/2131710937266589770",
-    "published_at": "2026-12-12T12:05:20Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -25,20 +15,9 @@
     "pays": [
       "ML"
     ],
-    "titre": "#Mali JNIM revendique une attaque contre une patrouille « de l’armée d’occupation russe à Tonka hier soir » View media 2 6 50 9",
-    "url": "https://x.com/SimNasr/status/2131041732955414649",
-    "published_at": "2026-12-10T12:00:00Z"
-  },
-  {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
-      "ML",
-      "BF"
-    ],
-    "titre": "L’EI Sahel revendique « + 150 morts dans les rangs de la milice apostate d’al-Qaeda [JNIM] » dont « 100 dans la région de Tombouctou 50 dans région de Sebha [Burkina Faso] le 29 novembre » View media",
-    "url": "https://x.com/SimNasr/status/2131040186700034520",
-    "published_at": "2026-12-10T12:00:00Z"
+    "titre": "#Mali JNIM revendique « le bombardement la caserne de l’armée d’occupation russe à Nampala ce midi » View media 2 5 31 4",
+    "url": "https://x.com/SimNasr/status/2132176904748953872",
+    "published_at": "2026-12-13T19:05:30Z"
   },
   {
     "media": "Thomas Dietrich",
@@ -132,47 +111,17 @@
     ],
     "titre": "Parade de Ouagadougou: des blindés \"made in Burkina\", 15 aéronefs, des drones et des systèmes de défense inédits",
     "url": "https://x.com/sputnik_afrique/status/2131784985665208398",
-    "published_at": "2026-12-12T17:05:20Z"
+    "published_at": "2026-12-12T12:00:00Z"
   },
   {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "NE"
-    ],
-    "titre": "Au Niger, une nouvelle production d'or a démarré: le budget de l'État recevra près de 100 millions de dollars sur quatre ans 📍 Site de Dargol, dans la région de Tillabéri, sud-ouest du pays",
-    "url": "https://x.com/sputnik_afrique/status/2131857121251840388",
-    "published_at": "2026-12-12T21:03:20Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "🇲🇱 Un nouveau convoi de 527 citernes arrive à Bamako, selon les autorités Ils ont été escortés tôt le matin par les FAMa \"malgré le froid\", a souligné la Direction générale du commerce, de la consomma",
-    "url": "https://x.com/sputnik_afrique/status/2131842021581258867",
-    "published_at": "2026-12-12T20:05:20Z"
-  },
-  {
-    "media": "Sputnik Afrique",
+    "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
       "BF"
     ],
-    "titre": "📹 Journées du médecin burkinabè: le Faso sur le chemin de la souveraineté sanitaire 🇧🇫 Des événements sont organisés dans ce pays du Sahel du 10 au 12 décembre pour discuter des perspectives de la méd",
-    "url": "https://x.com/sputnik_afrique/status/2131834471553048747",
-    "published_at": "2026-12-12T20:05:20Z"
-  },
-  {
-    "media": "Sputnik Africa",
-    "plateforme": "X",
-    "pays": [
-      "NE"
-    ],
-    "titre": "Russia's offer to develop African nuclear energy through local training and fuel reprocessing sounds like a \"song of liberation\" from neocolonialism, Nigerien entrepreneur Alassane Aboubakar told Sput",
-    "url": "https://x.com/sputnik_africa/status/2131837239822881091",
-    "published_at": "2026-12-12T20:05:20Z"
+    "titre": "💪 Burkinabe athlete breaks world record at powerlifting championship in Moscow Zan Alfred Bady, known as \"Caterpillar,\" performed a dip—an exercise involving lowering and raising the body on parallel",
+    "url": "https://x.com/sputnik_africa/status/2132183018253025418",
+    "published_at": "2026-12-13T19:05:30Z"
   },
   {
     "media": "Sputnik Africa",
@@ -180,28 +129,18 @@
     "pays": [
       "ML"
     ],
-    "titre": "▶️ Russian Africa Corps Drones Destroy Terrorist Camp in Mali: Reports 00:00 3 119",
-    "url": "https://x.com/sputnik_africa/status/2131827173711565268",
-    "published_at": "2026-12-12T19:05:20Z"
+    "titre": "🇲🇱 Mali has launched its 2027 national livestock vaccination campaign to protect animals from disease and strengthen the farming sector,︈ the PM's office announced",
+    "url": "https://x.com/sputnik_africa/status/2132172951772639397",
+    "published_at": "2026-12-13T18:05:30Z"
   },
   {
-    "media": "Sputnik Africa",
+    "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
-      "NE"
+      "SN"
     ],
-    "titre": "🇳🇪 Niger's new Center for Aviation Medicine will eliminate the need for flight crews to travel abroad for medical exams,⁢ Nigerien political scientist Mourtala Mahamane Guimba told Sputnik Africa",
-    "url": "https://x.com/sputnik_africa/status/2131817107176165472",
-    "published_at": "2026-12-12T19:05:20Z"
-  },
-  {
-    "media": "Anadolu Français",
-    "plateforme": "X",
-    "pays": [
-      "NE"
-    ],
-    "titre": "🌐 Araghchi attendu au Niger pour une réunion avec des pays du Sahel 🔗v",
-    "url": "https://x.com/anadolufrancais/status/2131830193685942689",
-    "published_at": "2026-12-12T20:05:20Z"
+    "titre": "Un député du parti majoritaire sénégalais dirigé par Ousmane Sonko a été placé en garde à vue dans la nuit de vendredi à samedi pour “diffamation et diffusion de fausses nouvelles”, après avoir été in",
+    "url": "https://x.com/trtafrikaFR/status/2132015787661545902",
+    "published_at": "2026-12-13T08:05:30Z"
   }
 ]
