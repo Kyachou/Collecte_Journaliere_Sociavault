@@ -2169,3 +2169,206 @@ targets:
     platform: "tiktok"
     country_code: "TG"
     url: "https://www.tiktok.com/@fegnassingbe"
+    
+  - name: "Studio Tamani"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/StudioTamani"
+
+  - name: "AMAP – Agence malienne de presse et de publicité"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/profile.php?id=61567753210652"   
+    
+  - name: "Sahelien.com"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/saheliencom"
+
+  - name: "Mali24"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/Mali24TV"   
+
+  - name: "Benbere"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/BenbereMali"
+
+  - name: "Kayes Kunafoni"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/Kayeskunafoni"
+
+  - name: "La Voix de Mopti"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/lavoixdemopti"
+
+  - name: "Kayes Infos"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/Kayesinfos"
+
+  - name: "TM1 TV"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/TM1TVMali"
+
+  - name: "L'Indicateur du Renouveau"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/profile.php?id=61572880692890"  
+  - name: "Joliba TV News"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/JolibaTV.News"
+
+  - name: "Anka Mali TV"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/ankamalitv"   
+
+  - name: "Sahel Tribune"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/ActualiteduSahel"   
+
+  - name: "Le Soft"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/p/Le-Soft-61554675015619"   
+
+  - name: "Le Jalon"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/LeJalonMedia"   
+
+  - name: "L'Essor"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/lessorofficiel"
+
+  - name: "Journal du Mali"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/journaldumali"
+
+  - name: "Kati 24"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/KatiVingtQuatre"
+
+  - name: "Gandhi Malien"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/GandhiMalien1"
+
+
+  - name: "Douentza Infos"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/DOUENTZAINFOS"
+
+  - name: "Ouverture Média"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/Ouverture.ml"
+
+  - name: "Radio Kledu"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/KleduCom"
+
+  - name: "Aziz Maïga ne ment pas"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/p/Aziz-Ma%C3%AFga-ne-ment-pas-100057349093655"  
+
+  - name: "Chodi Ag"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/chodi.ag.5"   
+
+  - name: "Diawoye Diaby"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/diawoyediabi"
+
+  - name: "Maison de la Presse du Mali"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/MaisonPresseML"
+
+  - name: "Gouvernement du Mali (CIGMA)"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/GouvMali"   
+
+
+  - name: "HAC Mali – Haute autorité de la communication"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/hacdumali"
+
+  - name: "Le Sahel"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/LeSahel.info"
+
+  - name: "Niger Inter"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/GroupedePresseMultimediasNigerinter"  
+
+  - name: "Tamtaminfo"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/tamtaminfo"
+
+  - name: "Tegades Web TV"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/people/Tegades-Web-tv/61573503426045"
+
+  - name: "Radio Garkuwa"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/RadioGarkuwa"
+
+  - name: "La roue de l'histoire"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/rouehistoire"
+
+  - name: "Les Échos du Niger"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/Lesechosduniger"
+
+  - name: "Le Souffle de Maradi"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/ElKaougeMahamaneLawaly"
+
+  - name: "Maidalili Namu"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/maidalili.namu.52"
+
+  - name: "Kader A-Wilik"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/profile.php?id=61593760301927"   
+
+
+  - name: "Fédération Nigérienne de Football (FENIFOOT)"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/www.fenifoot.football"
+
+  - name: "Centre Culturel Franco-Nigérien Jean Rouch"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/CCFNJeanRouch"
+
