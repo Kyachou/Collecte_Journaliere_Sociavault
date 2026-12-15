@@ -44,7 +44,8 @@ RECHECK_DELAY_HOURS = 72
 MAX_FACEBOOK_PAGES = 200
 MAX_OLD_CONSECUTIVE = 1
 REPLIES_MIN_COUNT = 5  # réponses récupérées seulement si le commentaire en a >= 5
-MAX_TWITTER_TWEET_PAGES = 200
+MAX_TWITTER_TWEET_PAGES = 30
+MAX_TWITTER_OLD_CONSECUTIVE = 5  # tolère un tweet épinglé ancien en tête de timeline
 MAX_TWITTER_REPLIES_PAGES = 100
 TWITTER_REPLIES_MIN_COUNT = 3
 REQUEST_TIMEOUT = 30
@@ -577,6 +578,9 @@ def extract_tweets_from_timeline(data):
             if isinstance(tr, dict):
                 result = tr.get("result")
                 if isinstance(result, dict):
+                    # Certains tweets sont enveloppés (TweetWithVisibilityResults)
+                    if not result.get("legacy") and isinstance(result.get("tweet"), dict):
+                        result = result["tweet"]
                     legacy = result.get("legacy") or {}
                     rest_id = result.get("rest_id") or legacy.get("id_str")
                     if rest_id and rest_id not in seen_ids:
@@ -593,15 +597,27 @@ def extract_tweets_from_timeline(data):
     return tweets
 
 
-def get_tweet_date(tweet):
+def tweet_date_from_id(tweet):
+    """Date exacte déduite de l'identifiant du tweet (snowflake X), sans dépendre
+    d'un champ created_at qui peut manquer dans la réponse de l'API."""
     legacy = tweet.get("legacy", {}) or {}
-    created_at = legacy.get("created_at")
-    if not created_at:
-        return None
+    rid = tweet.get("rest_id") or legacy.get("id_str") or tweet.get("id")
     try:
-        return datetime.strptime(created_at, "%a %b %d %H:%M:%S %z %Y").astimezone(timezone.utc)
+        ms = (int(rid) >> 22) + 1288834974657
+        return datetime.fromtimestamp(ms / 1000, timezone.utc)
     except Exception:
         return None
+
+
+def get_tweet_date(tweet):
+    legacy = tweet.get("legacy", {}) or {}
+    created_at = legacy.get("created_at") or tweet.get("created_at")
+    if created_at:
+        try:
+            return datetime.strptime(created_at, "%a %b %d %H:%M:%S %z %Y").astimezone(timezone.utc)
+        except Exception:
+            pass
+    return tweet_date_from_id(tweet)
 
 
 def get_twitter_recent_tweets(profile_url):
@@ -658,8 +674,8 @@ def get_twitter_recent_tweets(profile_url):
             if not cursor:
                 print("    Aucun cursor suivant.")
                 break
-            if old_consecutive >= MAX_OLD_CONSECUTIVE:
-                print(f"    {MAX_OLD_CONSECUTIVE} tweets anciens consécutifs rencontrés.")
+            if old_consecutive >= MAX_TWITTER_OLD_CONSECUTIVE:
+                print(f"    {MAX_TWITTER_OLD_CONSECUTIVE} tweets anciens consécutifs rencontrés.")
                 print("    Arrêt de la pagination Twitter.")
                 break
             page += 1
@@ -764,22 +780,18 @@ def normalize_tweet(tweet):
         .get("result", {}).get("legacy", {})
     ) or {}
     rest_id = tweet.get("rest_id") or legacy.get("id_str")
-    screen_name = user.get("screen_name")
+    screen_name = user.get("screen_name") or (
+        tweet.get("core", {}).get("user_results", {}).get("result", {})
+        .get("core", {}).get("screen_name")
+    )
     tweet["id"] = rest_id
     tweet["url"] = (
         f"https://x.com/{screen_name}/status/{rest_id}"
         if screen_name and rest_id else None
     )
     tweet["commentCount"] = legacy.get("reply_count", 0)
-    created_at = legacy.get("created_at")
-    if created_at:
-        try:
-            dt = datetime.strptime(created_at, "%a %b %d %H:%M:%S %z %Y").astimezone(timezone.utc)
-            tweet["creation_time"] = dt.isoformat()
-        except Exception:
-            tweet["creation_time"] = None
-    else:
-        tweet["creation_time"] = None
+    dt = get_tweet_date(tweet)
+    tweet["creation_time"] = dt.isoformat() if dt else None
     return tweet
 
 
