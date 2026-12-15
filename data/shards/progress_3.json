@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-14T09:27:51.172376+00:00",
+ "started_at": "2026-12-15T15:23:10.410743+00:00",
  "output_file": "raw_shard3.json",
  "done_targets": [
   "facebook|Leral|https://www.facebook.com/leralpointnet",
@@ -91,5 +91,5 @@
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-14T11:55:51.195445+00:00"
+ "finished_at": "2026-12-15T17:58:13.549841+00:00"
 }
