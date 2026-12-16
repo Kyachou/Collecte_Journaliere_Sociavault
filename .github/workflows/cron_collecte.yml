@@ -2,7 +2,7 @@ name: Collecte Sociavault quotidienne
 
 on:
   schedule:
-    # 16h00 UTC = 17h00 à Paris en hiver (18h en été : passer à "0 15 * * *" au changement d'heure)
+    # 21h00 UTC = 22h00 à Paris en hiver 
     - cron: "0 21 * * *"
   workflow_dispatch:
 
