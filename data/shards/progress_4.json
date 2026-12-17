@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-15T15:22:42.535589+00:00",
+ "started_at": "2026-12-17T01:45:41.023210+00:00",
  "output_file": "raw_shard4.json",
  "done_targets": [
   "facebook|Dakarbuzz|https://www.facebook.com/Dakarbuzz",
@@ -104,9 +104,16 @@
   "twitter|US Embassy Lomé (X @USEmbassyLome)|https://x.com/USEmbassyLome",
   "tiktok|Général de Brigade Abdourahamane Tiani|https://www.tiktok.com/@cnsp_niger",
   "tiktok|Capitaine Ibrahim Traoré compte d'info non officiel|https://www.tiktok.com/@king.captain.ibr",
-  "tiktok|RTB Télévision Burkina|https://www.tiktok.com/@rtbtiktok"
+  "tiktok|RTB Télévision Burkina|https://www.tiktok.com/@rtbtiktok",
+  "facebook|Mali24|https://www.facebook.com/Mali24TV",
+  "facebook|Benbere|https://www.facebook.com/BenbereMali",
+  "facebook|Anka Mali TV|https://www.facebook.com/ankamalitv",
+  "facebook|Douentza Infos|https://www.facebook.com/DOUENTZAINFOS",
+  "facebook|Diawoye Diaby|https://www.facebook.com/diawoyediabi",
+  "facebook|Les Échos du Niger|https://www.facebook.com/Lesechosduniger",
+  "facebook|Centre Culturel Franco-Nigérien Jean Rouch|https://www.facebook.com/CCFNJeanRouch"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-15T19:36:30.380918+00:00"
+ "finished_at": "2026-12-17T05:46:51.769840+00:00"
 }
