@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-15T15:22:46.903965+00:00",
+ "started_at": "2026-12-17T01:45:44.112237+00:00",
  "output_file": "raw_shard1.json",
  "done_targets": [
   "facebook|ORTM|https://www.facebook.com/ortmofficiel",
@@ -74,9 +74,20 @@
   "facebook|Cina Lawson|https://www.facebook.com/CinaLawsonOfficiel",
   "tiktok|Pulse Sénégal|https://www.tiktok.com/@pulsesenegal",
   "tiktok|Charles Blé Goudé Compte fan|https://www.tiktok.com/@presiblegoude",
-  "tiktok|Life TV|https://www.tiktok.com/@lifetvofficiel"
+  "tiktok|Life TV|https://www.tiktok.com/@lifetvofficiel",
+  "facebook|TM1 TV|https://www.facebook.com/TM1TVMali",
+  "facebook|L'Indicateur du Renouveau|https://www.facebook.com/profile.php?id=61572880692890",
+  "facebook|Le Jalon|https://www.facebook.com/LeJalonMedia",
+  "facebook|L'Essor|https://www.facebook.com/lessorofficiel",
+  "facebook|Aziz Maïga ne ment pas|https://www.facebook.com/p/Aziz-Ma%C3%AFga-ne-ment-pas-100057349093655",
+  "facebook|Chodi Ag|https://www.facebook.com/chodi.ag.5",
+  "facebook|Maison de la Presse du Mali|https://www.facebook.com/MaisonPresseML",
+  "facebook|Gouvernement du Mali (CIGMA)|https://www.facebook.com/GouvMali",
+  "facebook|Radio Garkuwa|https://www.facebook.com/RadioGarkuwa",
+  "facebook|Le Souffle de Maradi|https://www.facebook.com/ElKaougeMahamaneLawaly",
+  "facebook|Maidalili Namu|https://www.facebook.com/maidalili.namu.52"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-15T17:03:57.777111+00:00"
+ "finished_at": "2026-12-17T04:01:28.377357+00:00"
 }
