@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-15T15:22:42.821205+00:00",
+ "started_at": "2026-12-17T01:46:05.735255+00:00",
  "output_file": "raw_shard0.json",
  "done_targets": [
   "facebook|Seneweb|https://www.facebook.com/Senewebcom",
@@ -82,9 +82,18 @@
   "tiktok|Abass Fall|https://www.tiktok.com/@abass_fall",
   "tiktok|Bénin TV SRTB|https://www.tiktok.com/@benintvsrtb",
   "tiktok|RTI 1 / RTI 2 / RTI Info|https://www.tiktok.com/@rtiinfo",
-  "tiktok|NCI|https://www.tiktok.com/@nouvellechaineivoirienne"
+  "tiktok|NCI|https://www.tiktok.com/@nouvellechaineivoirienne",
+  "facebook|Studio Tamani|https://www.facebook.com/StudioTamani",
+  "facebook|Sahelien.com|https://www.facebook.com/saheliencom",
+  "facebook|Kayes Kunafoni|https://www.facebook.com/Kayeskunafoni",
+  "facebook|Joliba TV News|https://www.facebook.com/JolibaTV.News",
+  "facebook|Sahel Tribune|https://www.facebook.com/ActualiteduSahel",
+  "facebook|Journal du Mali|https://www.facebook.com/journaldumali",
+  "facebook|Ouverture Média|https://www.facebook.com/Ouverture.ml",
+  "facebook|Le Sahel|https://www.facebook.com/LeSahel.info",
+  "facebook|Tamtaminfo|https://www.facebook.com/tamtaminfo"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-15T17:30:34.697258+00:00"
+ "finished_at": "2026-12-17T03:40:48.123895+00:00"
 }
