@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-15T15:22:37.552128+00:00",
+ "started_at": "2026-12-17T01:45:40.122110+00:00",
  "output_file": "raw_shard2.json",
  "done_targets": [
   "facebook|Sonko Officiel|https://www.facebook.com/SonkoOfficiel",
@@ -87,9 +87,17 @@
   "twitter|Togo First / République Togolaise (X @TogoFirst)|https://x.com/TogoFirst",
   "tiktok|Seneweb|https://www.tiktok.com/@seneweb_officiel",
   "tiktok|Burkina Info AES.BF-NE-ML|https://www.tiktok.com/@burkina.infos.aes",
-  "tiktok|Thomas Boni Yayi|https://www.tiktok.com/@dr.boniyayi"
+  "tiktok|Thomas Boni Yayi|https://www.tiktok.com/@dr.boniyayi",
+  "facebook|Kayes Infos|https://www.facebook.com/Kayesinfos",
+  "facebook|Le Soft|https://www.facebook.com/p/Le-Soft-61554675015619",
+  "facebook|Radio Kledu|https://www.facebook.com/KleduCom",
+  "facebook|HAC Mali – Haute autorité de la communication|https://www.facebook.com/hacdumali",
+  "facebook|Niger Inter|https://www.facebook.com/GroupedePresseMultimediasNigerinter",
+  "facebook|Tegades Web TV|https://www.facebook.com/people/Tegades-Web-tv/61573503426045",
+  "facebook|La roue de l'histoire|https://www.facebook.com/rouehistoire",
+  "facebook|Kader A-Wilik|https://www.facebook.com/profile.php?id=61593760301927"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-15T18:11:30.724677+00:00"
+ "finished_at": "2026-12-17T03:31:44.350187+00:00"
 }
