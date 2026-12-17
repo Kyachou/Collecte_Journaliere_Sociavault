@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-15T15:23:10.410743+00:00",
+ "started_at": "2026-12-17T01:45:43.379434+00:00",
  "output_file": "raw_shard3.json",
  "done_targets": [
   "facebook|Leral|https://www.facebook.com/leralpointnet",
@@ -87,9 +87,14 @@
   "twitter|Robert Dussey (X @rdussey)|https://x.com/rdussey",
   "tiktok|Actu-TV-SénégalSN|https://www.tiktok.com/@actu_tv_senegal",
   "tiktok|ORTM Mali|https://www.tiktok.com/@ortmmali1",
-  "tiktok|Faure Gnassingbé|https://www.tiktok.com/@fegnassingbe"
+  "tiktok|Faure Gnassingbé|https://www.tiktok.com/@fegnassingbe",
+  "facebook|AMAP – Agence malienne de presse et de publicité|https://www.facebook.com/profile.php?id=61567753210652",
+  "facebook|La Voix de Mopti|https://www.facebook.com/lavoixdemopti",
+  "facebook|Kati 24|https://www.facebook.com/KatiVingtQuatre",
+  "facebook|Gandhi Malien|https://www.facebook.com/GandhiMalien1",
+  "facebook|Fédération Nigérienne de Football (FENIFOOT)|https://www.facebook.com/www.fenifoot.football"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-15T17:58:13.549841+00:00"
+ "finished_at": "2026-12-17T04:54:40.817286+00:00"
 }
