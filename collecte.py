@@ -789,7 +789,12 @@ def normalize_tweet(tweet):
         f"https://x.com/{screen_name}/status/{rest_id}"
         if screen_name and rest_id else None
     )
-    tweet["commentCount"] = legacy.get("reply_count", 0)
+    # X a déplacé reply_count de legacy vers counts : on lit les deux
+    tweet["commentCount"] = (
+        legacy.get("reply_count")
+        or (tweet.get("counts") or {}).get("reply_count")
+        or 0
+    )
     dt = get_tweet_date(tweet)
     tweet["creation_time"] = dt.isoformat() if dt else None
     return tweet
@@ -799,7 +804,12 @@ def fetch_comments_for(platform, post):
     if platform == "facebook":
         return get_all_facebook_comments(get_post_url(post))
     if platform in ("twitter", "x"):
-        declared_replies = post.get("commentCount", 0) or 0
+        declared_replies = (
+            post.get("commentCount")
+            or (post.get("counts") or {}).get("reply_count")
+            or (post.get("legacy") or {}).get("reply_count")
+            or 0
+        )
         if declared_replies < TWITTER_REPLIES_MIN_COUNT:
             return []
         tweet_id = post.get("id")
