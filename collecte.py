@@ -1,3 +1,4 @@
+import re
 import os
 import json
 import time
@@ -48,6 +49,11 @@ MAX_TWITTER_TWEET_PAGES = 30
 MAX_TWITTER_OLD_CONSECUTIVE = 5  # tolère un tweet épinglé ancien en tête de timeline
 MAX_TWITTER_REPLIES_PAGES = 100
 TWITTER_REPLIES_MIN_COUNT = 3
+MAX_TIKTOK_VIDEO_PAGES = 10
+MAX_TIKTOK_OLD_CONSECUTIVE = 2   # stop dès 2 vidéos de plus de 24h d'affilée (les épinglées anciennes ne comptent pas)
+MAX_TIKTOK_COMMENT_PAGES = 200
+MAX_TIKTOK_REPLY_PAGES = 50
+TIKTOK_COMMENTS_MIN_COUNT = 3    # on ne va chercher les commentaires que si la vidéo en annonce >= 3
 REQUEST_TIMEOUT = 30
 SLEEP_BETWEEN_REQUESTS = 1
 RATE_LIMIT_BACKOFF_SECONDS = [5, 10, 15]
@@ -800,9 +806,169 @@ def normalize_tweet(tweet):
     return tweet
 
 
+# ----------------------------------------------------------------------------
+# TIKTOK  (endpoints SociaVault : /scrape/tiktok/videos, /comments, /comment-replies)
+# ----------------------------------------------------------------------------
+def tiktok_handle_from_url(profile_url):
+    m = re.search(r"tiktok\.com/@([^/?#]+)", profile_url or "")
+    return m.group(1) if m else None
+
+
+def _as_list(node):
+    """SociaVault renvoie souvent les listes sous forme de dict {"0": ..., "1": ...}."""
+    if isinstance(node, dict):
+        return list(node.values())
+    if isinstance(node, list):
+        return node
+    return []
+
+
+def get_tiktok_recent_videos(profile_url):
+    handle = tiktok_handle_from_url(profile_url)
+    if not handle:
+        print("    Handle TikTok introuvable dans l'URL")
+        return []
+    endpoint = f"{BASE_URL}/scrape/tiktok/videos"
+    cutoff = cutoff_24h()
+    videos, cursor, page, old_consecutive = [], None, 1, 0
+    print(f"    Recherche des vidéos TikTok depuis {cutoff.isoformat()}")
+
+    while page <= MAX_TIKTOK_VIDEO_PAGES:
+        params = {"handle": handle, "sort_by": "latest"}
+        if cursor:
+            params["max_cursor"] = cursor
+        try:
+            res = api_get(endpoint, params=params, timeout=REQUEST_TIMEOUT)
+            if res is None:
+                break
+            if res.status_code != 200:
+                print(f"    Erreur vidéos TikTok HTTP {res.status_code}")
+                break
+            data = res.json().get("data", {}) or {}
+            batch = _as_list(data.get("aweme_list"))
+            if not batch:
+                print("    Aucune vidéo dans la réponse.")
+                break
+
+            page_recent = page_old = 0
+            for v in batch:
+                try:
+                    created = datetime.fromtimestamp(int(v.get("create_time")), timezone.utc)
+                except Exception:
+                    videos.append(v)          # date illisible : gardée, le filtre 24h tranchera
+                    continue
+                if created >= cutoff:
+                    videos.append(v)
+                    page_recent += 1
+                    old_consecutive = 0
+                elif v.get("is_top"):
+                    pass                      # vidéo épinglée ancienne : ignorée, ne stoppe pas
+                else:
+                    page_old += 1
+                    old_consecutive += 1
+            print(f"    Page {page} : {page_recent} récent(s), {page_old} ancien(s)")
+
+            if old_consecutive >= MAX_TIKTOK_OLD_CONSECUTIVE:
+                print("    Vidéos anciennes consécutives : arrêt de la pagination TikTok.")
+                break
+            if not data.get("has_more"):
+                break
+            cursor = data.get("max_cursor")
+            if not cursor:
+                break
+            page += 1
+            time.sleep(SLEEP_BETWEEN_REQUESTS)
+        except Exception as e:
+            print(f"    Erreur TikTok : {e}")
+            break
+    return videos
+
+
+def normalize_tiktok_video(video, handle):
+    stats = video.get("statistics") or {}
+    vid = str(video.get("aweme_id") or "")
+    author = (video.get("author") or {}).get("unique_id") or handle
+    video["id"] = vid
+    video["url"] = f"https://www.tiktok.com/@{author}/video/{vid}" if vid and author else None
+    video["commentCount"] = stats.get("comment_count", 0) or 0
+    try:
+        video["creation_time"] = datetime.fromtimestamp(int(video.get("create_time")), timezone.utc).isoformat()
+    except Exception:
+        video["creation_time"] = None
+    return video
+
+
+def tiktok_comment_to_like(c):
+    user = c.get("user") or {}
+    try:
+        created = datetime.fromtimestamp(int(c.get("create_time")), timezone.utc).isoformat()
+    except Exception:
+        created = None
+    return {
+        "id": c.get("cid"),
+        "text": c.get("text"),
+        "created_at": created,
+        "like_count": c.get("digg_count", 0),
+        "reply_count": c.get("reply_comment_total", 0) or 0,
+        "author": {"name": user.get("nickname"), "screen_name": user.get("unique_id")},
+        "replies": [],
+    }
+
+
+def _tiktok_paginated(endpoint, params, max_pages, label):
+    """Lit data.comments + data.cursor / has_more. Retourne None si échec dès la 1re page."""
+    items, cursor, page = [], None, 1
+    while page <= max_pages:
+        if runtime_budget_exceeded():
+            print(f"          Budget de temps atteint — arrêt ({label}).")
+            break
+        p = dict(params)
+        if cursor:
+            p["cursor"] = cursor
+        res = api_get(endpoint, params=p, timeout=REQUEST_TIMEOUT)
+        if res is None or res.status_code != 200:
+            print(f"          Erreur {label} HTTP {getattr(res, 'status_code', 'réseau')}")
+            return None if page == 1 else items
+        data = res.json().get("data", {}) or {}
+        batch = _as_list(data.get("comments"))
+        items.extend(batch)
+        if not batch or not data.get("has_more"):
+            break
+        cursor = data.get("cursor")
+        if not cursor:
+            break
+        page += 1
+        time.sleep(SLEEP_BETWEEN_REQUESTS)
+    return items
+
+
+def get_tiktok_comments(video_url):
+    raw = _tiktok_paginated(f"{BASE_URL}/scrape/tiktok/comments", {"url": video_url},
+                            MAX_TIKTOK_COMMENT_PAGES, "commentaires TikTok")
+    if raw is None:
+        return None
+    comments = [tiktok_comment_to_like(c) for c in raw if str(c.get("reply_id", "0")) in ("0", "None", "")]
+    for c in comments:
+        if c["reply_count"] >= REPLIES_MIN_COUNT and c["id"]:
+            print(f"       {c['reply_count']} réponse(s) annoncée(s) pour le commentaire {c['id']}")
+            reps = _tiktok_paginated(f"{BASE_URL}/scrape/tiktok/comment-replies",
+                                     {"comment_id": c["id"], "url": video_url},
+                                     MAX_TIKTOK_REPLY_PAGES, "réponses TikTok")
+            c["replies"] = [tiktok_comment_to_like(r) for r in (reps or [])]
+    return comments
+
+
+def detail_key_for(platform):
+    return {"facebook": "post_details", "tiktok": "video_details"}.get(platform, "tweet_details")
+
+
 def fetch_comments_for(platform, post):
     if platform == "facebook":
         return get_all_facebook_comments(get_post_url(post))
+    if platform == "tiktok":
+        if (post.get("commentCount") or 0) < TIKTOK_COMMENTS_MIN_COUNT:
+            return []
+        return get_tiktok_comments(get_post_url(post))
     if platform in ("twitter", "x"):
         declared_replies = (
             post.get("commentCount")
@@ -857,7 +1023,7 @@ def process_item(post, target_name, target_url, platform, pending, target_data):
         return
     count = len(comments)
     print(f"       {count} commentaire(s)/réponse(s) récupéré(s)")
-    detail_key = "post_details" if platform == "facebook" else "tweet_details"
+    detail_key = detail_key_for(platform)
 
     if count > INITIAL_DIRECT_THRESHOLD:
         # Assez de commentaires dès la capture : direct dans le raw JSON, pas de pending.
@@ -899,7 +1065,7 @@ def commit_pending_item_to_corpus(corpus, item, post, comments, current_count, s
     country_code = item.get("country_code")
     post["_target_url"] = target_url
     target_data = get_or_create_target_data(corpus, target_name, platform, target_url, country_code)
-    detail_key = "post_details" if platform == "facebook" else "tweet_details"
+    detail_key = detail_key_for(platform)
     target_data["posts_collectes"].append({
         detail_key: post,
         "comments_count": current_count,
@@ -1011,6 +1177,40 @@ def process_facebook_target(target, pending, corpus):
         process_item(post=post, target_name=name, target_url=url,
                       platform="facebook", pending=pending, target_data=target_data)
         # NOUVEAU : sauvegarde après CHAQUE post, plus seulement en fin de cible
+        save_pending(pending)
+        save_corpus(corpus)
+        time.sleep(SLEEP_BETWEEN_REQUESTS)
+    return not runtime_budget_exceeded()
+
+
+def process_tiktok_target(target, pending, corpus):
+    name = target.get("name", "Sans nom")
+    url = target.get("url")
+    country_code = target.get("country_code")
+    print()
+    print("----------------------------------------------------")
+    print(f" TIKTOK : {name}")
+    print(f"   URL : {url}")
+    if not url:
+        print("    URL TikTok absente")
+        return True
+
+    handle = tiktok_handle_from_url(url)
+    target_data = get_or_create_target_data(corpus, name, "tiktok", url, country_code)
+    raw = get_tiktok_recent_videos(url)
+    print(f"\n    {len(raw)} vidéo(s) récupérée(s) (avant filtre 24h).")
+    videos = [normalize_tiktok_video(v, handle) for v in raw]
+    videos = [v for v in videos if v.get("creation_time")]
+    videos.sort(key=lambda v: get_post_date(v) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+
+    for video in videos:
+        if runtime_budget_exceeded():
+            print(" Budget de temps global atteint — arrêt propre avant la fin de cette cible.")
+            save_pending(pending)
+            save_corpus(corpus)
+            return False
+        process_item(post=video, target_name=name, target_url=url,
+                     platform="tiktok", pending=pending, target_data=target_data)
         save_pending(pending)
         save_corpus(corpus)
         time.sleep(SLEEP_BETWEEN_REQUESTS)
@@ -1176,6 +1376,8 @@ def main():
                 finished = process_facebook_target(target, pending, corpus)
             elif platform in ("twitter", "x"):
                 finished = process_twitter_target(target, pending, corpus)
+            elif platform == "tiktok":
+                finished = process_tiktok_target(target, pending, corpus)
             else:
                 print(f" Plateforme ignorée par ce script : {platform}")
 
