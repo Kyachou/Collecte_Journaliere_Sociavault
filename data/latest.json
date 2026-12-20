@@ -1,5 +1,15 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "Dix civils, tous membres d'une même famille, dont un nourrisson de 10 jours, ont été tués samedi 19 décembre par une frappe de drone dans la région de Taoudénit, dans le nord du Mali, alors qu'ils fuy",
+    "url": "https://x.com/RFIAfrique/status/2134723672434700482",
+    "published_at": "2026-12-20T19:05:51Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -8,6 +18,16 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali JNIM revendique aujourd’hui « une embuscade contre les milices [Dozos] tout en empêchant les renforts à proximité de Dogofry / un IED contre un véhicule de l’armée d’occupation russe dans les fa",
+    "url": "https://x.com/SimNasr/status/2134722099269022048",
+    "published_at": "2026-12-20T19:05:51Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -75,40 +95,34 @@
     "media": "RT en français",
     "plateforme": "X",
     "pays": [
+      "ML",
+      "BF",
       "NE"
     ],
-    "titre": "🇳🇪 Au #Niger, la fête nationale résonne au son de la musique et du patriotisme À l'occasion du 68e anniversaire de la proclamation de la République, la chorale universitaire de Niamey organise une gra",
-    "url": "https://x.com/RTenfrancais/status/2134370684071743555",
-    "published_at": "2026-12-19T20:04:57Z"
+    "titre": "📢 Ouverture de la session confédérale du Conseil des ministres de l'#AES ce 20 décembre à Ouagadougou Présidée par le Premier ministre burkinabè, cette rencontre est la dernière étape avant la session",
+    "url": "https://x.com/RTenfrancais/status/2134733072025506203",
+    "published_at": "2026-12-20T20:05:51Z"
   },
   {
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
-      "BF"
+      "ML",
+      "BF",
+      "NE"
     ],
-    "titre": "🇧🇫 Animé burkinabè: un personnage héroïque faisant penser à Ibrahim Traoré sauve son peuple des soldats ennemis 📹 Ce dessin animé, créé probablement à l'aide de l'IA, gagne de la popularité sur les ré",
-    "url": "https://x.com/sputnik_afrique/status/2134348538045935945",
-    "published_at": "2026-12-19T18:04:57Z"
+    "titre": "L'AES élabore sa feuille de route pour l'an III et définit ses priorités Selon la primature burkinabè, les axes proposées par le ministre nigérien de la Défense Salifou Mody: ▪️ la souveraineté alimen",
+    "url": "https://x.com/sputnik_afrique/status/2134733574645416132",
+    "published_at": "2026-12-20T20:05:51Z"
   },
   {
-    "media": "Sputnik Afrique",
+    "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
-      "ML"
+      "NE"
     ],
-    "titre": "Assimi Goïta distingué pour l'émancipation des jeunes en Afrique Le Président de la Transition malienne a reçu le \"Prix de l’émancipation africaine de la jeunesse 2027\" décerné par l’Union panafricain",
-    "url": "https://x.com/sputnik_afrique/status/2134340987841401148",
-    "published_at": "2026-12-19T18:04:57Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Au Burkina Faso, un nouveau centre hospitalier régional inauguré Le Premier ministre, Rimtalba Jean Emmanuel Ouédraogo, était présent à l'ouverture ce 19 décembre",
-    "url": "https://x.com/sputnik_afrique/status/2134325888292720904",
-    "published_at": "2026-12-19T17:04:57Z"
+    "titre": "🇳🇪 A civil-military concert was held in Niamey to celebrate the 68th anniversary of Niger's republic,⁠ a Sputnik Africa correspondent reported",
+    "url": "https://x.com/sputnik_africa/status/2134712183716274259",
+    "published_at": "2026-12-20T19:05:51Z"
   }
 ]
