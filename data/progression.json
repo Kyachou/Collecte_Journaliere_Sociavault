@@ -1,8 +1,8 @@
 {
- "started_at": "2026-12-19T20:34:12.114820+00:00",
- "output_file": "sociavault_raw2026-12-19_20-34-11.json",
- "complete": true,
+ "started_at": "2026-12-20T20:40:55.079889+00:00",
+ "output_file": "sociavault_raw2026-12-20_20-40-55.json",
+ "complete": false,
  "mode": "morceaux",
- "morceaux_recus": 5,
+ "morceaux_recus": 2,
  "morceaux_attendus": 5
 }
