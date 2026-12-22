@@ -1,5 +1,15 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "Le Fonds monétaire international (FMI) a donné, lundi 21 décembre, son feu vert à un nouveau programme d'aide à destination du Sénégal",
+    "url": "https://x.com/RFIAfrique/status/2135455683017375962",
+    "published_at": "2026-12-22T20:05:06Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -8,6 +18,26 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali JNIM dénonce une frappe qui a visé des civils déplacés à la frontière avec la Mauritanie le 19 décembre « 2 femmes et 4 enfants tués par une frappe de drone turc Bayraktar […] fermer les yeux su",
+    "url": "https://x.com/SimNasr/status/2135373891941855450",
+    "published_at": "2026-12-22T14:05:06Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali de source propre des images drone de plusieurs minutes de l’aéroport de Gao datant du 17 décembre",
+    "url": "https://x.com/SimNasr/status/2135136566628807096",
+    "published_at": "2026-12-21T23:05:06Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -72,13 +102,57 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
+    "media": "RT en français",
+    "plateforme": "X",
+    "pays": [
+      "SN",
+      "ML",
+      "BF"
+    ],
+    "titre": "🟩 Chers amis, une surprise vous attend ce soir à l’antenne ! Rendez-vous à 20h (heure de Moscou) 🇹🇳 Tunis ➡️ 18h 🇨🇮 Abidjan ➡️ 17h 🇨🇫 Bangui ➡️ 18h 🇫🇷 Paris ➡️ 18h 🇸🇳 Dakar ➡️ 17h 🇨🇩 Kinshasa ➡️ 18h 🇲",
+    "url": "https://x.com/RTenfrancais/status/2135314860116242797",
+    "published_at": "2026-12-22T10:05:06Z"
+  },
+  {
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
       "ML"
     ],
-    "titre": "🇲🇱🇷🇺 Au Mali, les éclaireurs de l'Africa Corps russe ont découvert un poste d'observation abandonné des terroristes View media 2 20 653",
-    "url": "https://x.com/sputnik_afrique/status/2135095962439987413",
-    "published_at": "2026-12-21T20:04:50Z"
+    "titre": "Le Mali a intronisé le nouveau Diamanatigui Koutiala, chef coutumier de la région Ce rôle crucial pour la société malienne est désormais confié à Adama Sidiki Ouattara",
+    "url": "https://x.com/sputnik_afrique/status/2135379332017054024",
+    "published_at": "2026-12-22T15:05:06Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "La souveraineté numérique de l'Afrique \"n'existe pas réellement\" – Aboubacar Sadikh Ndiaye, expert sénégalais De l'utilisation de logiciels étrangers dans les administrations à la dépendance aux infra",
+    "url": "https://x.com/sputnik_afrique/status/2135481000020869513",
+    "published_at": "2026-12-22T21:03:06Z"
+  },
+  {
+    "media": "Sputnik Africa",
+    "plateforme": "X",
+    "pays": [
+      "ML",
+      "BF",
+      "NE"
+    ],
+    "titre": "🎙 Sputnik Radio | CFA Franc Trap: Can Africa Break Free From Colonial Monetary Control? As Mali, Burkina Faso, and Niger explore a common currency, Akil Kokayi Khalfani of the Africana Institute at Es",
+    "url": "https://x.com/sputnik_africa/status/2135436204799889829",
+    "published_at": "2026-12-22T18:05:06Z"
+  },
+  {
+    "media": "TRT Afrika Français",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "Au Mali, la jeunesse soninké veut prendre le relais des générations précédentes pour préserver un patrimoine transmis depuis des siècles",
+    "url": "https://x.com/trtafrikaFR/status/2135450301373071472",
+    "published_at": "2026-12-22T19:05:06Z"
   }
 ]
