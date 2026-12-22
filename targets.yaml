@@ -2372,3 +2372,294 @@ targets:
     country_code: "NE"
     url: "https://www.facebook.com/CCFNJeanRouch"
 
+  - name: "Police nationale"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/policenationale.sn"
+
+  - name: "Youssou Ndour"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/YoussouNdourOfficiel"
+
+  - name: "7TV"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/7TVSenegal"
+
+  - name: "Le Soleil"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/lesoleilsnofficiel"
+
+  - name: "SenTV"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/www.sentv.info"
+
+  - name: "SeneNews"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/senenews"
+
+  - name: "Senego"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/senegosite"
+
+  - name: "AfricTivistes"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/africtivistes"
+
+  - name: "Biennale de Dakar"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/BiennaledeDakarOfficiel"
+
+  - name: "Colonel Assa Badiallo Touré"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/SanteMali"
+
+  - name: "FAMa"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/FAMa.Mali"
+
+  - name: "La Perspective Sahélienne"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/perspectivesahelienne"
+
+  - name: "Sidiki Diabaté"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/SidikiDiabateOfficiel"
+
+  - name: "Malinews TV"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/malinewstv"
+
+  - name: "Renouveau TV"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/renouveautv"
+
+  - name: "Dr Jean Baptiste Zongo"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/JeanBaptisteZongo"
+
+  - name: "Labari TV"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/labaritv"
+
+  - name: "Sahara FM Agadez"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/saharafm"
+
+  - name: "ROTAB Niger"
+    platform: "facebook"
+    country_code: "NE"
+    url: "https://www.facebook.com/rotabniger"
+
+  - name: "Anne Désirée Ouloto"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/FonctionPubliqueCI"
+
+  - name: "Jacques Assahoré Konan"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/EnvironnementCI"
+
+  - name: "Siandou Fofana"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/TourismeCI"
+
+  - name: "Silué Adjé Silas"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/SportsCI"
+
+  - name: "Les Echos du Faso"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/LesEchosduFaso"
+
+  - name: "Ouaga FM"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/OuagaFM"
+
+  - name: "Scoop Africa"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/ScoopAfrica"
+
+  - name: "A'Salfo (Magic System)"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/asalfo.magicsystem"
+
+  - name: "Willy Dumbo"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/WillyDumboOfficiel"
+
+  - name: "AIP"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/agencepresseaip"
+
+  - name: "Connectionivoirienne"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/100041393091437"
+
+  - name: "Ivoirematin"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/ivoirematin"
+
+  - name: "Koaci.com"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/KOACI"
+
+  - name: "Pulse Côte d'Ivoire"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/pulsecotedivoire"
+
+  - name: "Yeclo"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/YECLOofficiel"
+
+  - name: "Pascal Affi N'Guessan"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/FPIOfficiel"
+
+  - name: "FEMUA"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/femua"
+
+  - name: "LIDHO"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/lidho.ci"
+
+  - name: "MASA"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/masadabidjan"
+
+  - name: "Jean-Michel Abimbola"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/CultureBenin"
+
+  - name: "Urgences Panafricanistes"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/UrgencesPanafricanistes"
+
+  - name: "24 Heures au Bénin"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/24haubenin.info"
+
+  - name: "Daabaaru"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/daabaaru"
+
+  - name: "FONAC"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/fonac.benin"
+
+  - name: "Vodun Days"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/vodundays"
+
+  - name: "Union européenne au Togo"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/EUinTogo"
+
+  - name: "Antoine Lekpa Gbegbeni"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/AgricultureTogo"
+
+  - name: "Moustafa Mijiyawa"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/SanteTogo"
+
+  - name: "Rose Kayi Mivedor"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/CommerceTogo"
+
+  - name: "Egountchi Behanzin (Sylvain Afoua, LDNA)"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/EgountchiBehanzinOfficiel"
+
+  - name: "24heureinfo"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/24heureinfo"
+
+  - name: "ATOP"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/atop.tg"
+
+  - name: "Togo Matin"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/togomatin"
+
+  - name: "Togo Web TV"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/togowebtv"
+
+  - name: "Amnesty Togo"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/AmnestyTogo"
+
+  - name: "Yunus Emre Enstitüsü"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/yeeDakar"
+
+  - name: "Média Officiel Turc"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/TRTFrancais"
+
+  - name: "Média Publique Allemand"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/DWfrancais"
+
+  - name: "TRT Afrika Français"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/trtafrikafr"
+
+
