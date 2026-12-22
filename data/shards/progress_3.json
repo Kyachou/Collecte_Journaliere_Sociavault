@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T23:38:56.301094+00:00",
+ "started_at": "2026-12-22T19:22:01.945641+00:00",
  "output_file": "raw_shard3.json",
  "done_targets": [
   "facebook|Leral|https://www.facebook.com/leralpointnet",
@@ -92,9 +92,23 @@
   "facebook|La Voix de Mopti|https://www.facebook.com/lavoixdemopti",
   "facebook|Kati 24|https://www.facebook.com/KatiVingtQuatre",
   "facebook|Gandhi Malien|https://www.facebook.com/GandhiMalien1",
-  "facebook|Fédération Nigérienne de Football (FENIFOOT)|https://www.facebook.com/www.fenifoot.football"
+  "facebook|Fédération Nigérienne de Football (FENIFOOT)|https://www.facebook.com/www.fenifoot.football",
+  "facebook|Police nationale|https://www.facebook.com/policenationale.sn",
+  "facebook|7TV|https://www.facebook.com/7TVSenegal",
+  "facebook|AfricTivistes|https://www.facebook.com/africtivistes",
+  "facebook|Labari TV|https://www.facebook.com/labaritv",
+  "facebook|ROTAB Niger|https://www.facebook.com/rotabniger",
+  "facebook|Anne Désirée Ouloto|https://www.facebook.com/FonctionPubliqueCI",
+  "facebook|Les Echos du Faso|https://www.facebook.com/LesEchosduFaso",
+  "facebook|Scoop Africa|https://www.facebook.com/ScoopAfrica",
+  "facebook|AIP|https://www.facebook.com/agencepresseaip",
+  "facebook|Koaci.com|https://www.facebook.com/KOACI",
+  "facebook|Vodun Days|https://www.facebook.com/vodundays",
+  "facebook|Union européenne au Togo|https://www.facebook.com/EUinTogo",
+  "facebook|Moustafa Mijiyawa|https://www.facebook.com/SanteTogo",
+  "facebook|Togo Web TV|https://www.facebook.com/togowebtv"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-22T01:44:19.199457+00:00"
+ "finished_at": "2026-12-22T21:27:45.845073+00:00"
 }
