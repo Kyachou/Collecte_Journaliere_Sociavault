@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T23:38:51.983036+00:00",
+ "started_at": "2026-12-22T19:20:26.383533+00:00",
  "output_file": "raw_shard4.json",
  "done_targets": [
   "facebook|Dakarbuzz|https://www.facebook.com/Dakarbuzz",
@@ -111,9 +111,19 @@
   "facebook|Douentza Infos|https://www.facebook.com/DOUENTZAINFOS",
   "facebook|Diawoye Diaby|https://www.facebook.com/diawoyediabi",
   "facebook|Les Échos du Niger|https://www.facebook.com/Lesechosduniger",
-  "facebook|Centre Culturel Franco-Nigérien Jean Rouch|https://www.facebook.com/CCFNJeanRouch"
+  "facebook|Centre Culturel Franco-Nigérien Jean Rouch|https://www.facebook.com/CCFNJeanRouch",
+  "facebook|Youssou Ndour|https://www.facebook.com/YoussouNdourOfficiel",
+  "facebook|SenTV|https://www.facebook.com/www.sentv.info",
+  "facebook|Colonel Assa Badiallo Touré|https://www.facebook.com/SanteMali",
+  "facebook|La Perspective Sahélienne|https://www.facebook.com/perspectivesahelienne",
+  "facebook|Renouveau TV|https://www.facebook.com/renouveautv",
+  "facebook|Dr Jean Baptiste Zongo|https://www.facebook.com/JeanBaptisteZongo",
+  "facebook|Sahara FM Agadez|https://www.facebook.com/saharafm",
+  "facebook|Jacques Assahoré Konan|https://www.facebook.com/EnvironnementCI",
+  "facebook|Ouaga FM|https://www.facebook.com/OuagaFM",
+  "facebook|24 Heures au Bénin|https://www.facebook.com/24haubenin.info"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-22T02:00:40.521053+00:00"
+ "finished_at": "2026-12-22T21:54:16.767104+00:00"
 }
