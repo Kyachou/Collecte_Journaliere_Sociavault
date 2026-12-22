@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-21T23:38:53.445690+00:00",
+ "started_at": "2026-12-22T19:20:03.884287+00:00",
  "output_file": "raw_shard1.json",
  "done_targets": [
   "facebook|ORTM|https://www.facebook.com/ortmofficiel",
@@ -85,9 +85,27 @@
   "facebook|Gouvernement du Mali (CIGMA)|https://www.facebook.com/GouvMali",
   "facebook|Radio Garkuwa|https://www.facebook.com/RadioGarkuwa",
   "facebook|Le Souffle de Maradi|https://www.facebook.com/ElKaougeMahamaneLawaly",
-  "facebook|Maidalili Namu|https://www.facebook.com/maidalili.namu.52"
+  "facebook|Maidalili Namu|https://www.facebook.com/maidalili.namu.52",
+  "facebook|SeneNews|https://www.facebook.com/senenews",
+  "facebook|Biennale de Dakar|https://www.facebook.com/BiennaledeDakarOfficiel",
+  "facebook|Malinews TV|https://www.facebook.com/malinewstv",
+  "facebook|Silué Adjé Silas|https://www.facebook.com/SportsCI",
+  "facebook|Ivoirematin|https://www.facebook.com/ivoirematin",
+  "facebook|Pulse Côte d'Ivoire|https://www.facebook.com/pulsecotedivoire",
+  "facebook|Yeclo|https://www.facebook.com/YECLOofficiel",
+  "facebook|FEMUA|https://www.facebook.com/femua",
+  "facebook|LIDHO|https://www.facebook.com/lidho.ci",
+  "facebook|MASA|https://www.facebook.com/masadabidjan",
+  "facebook|Jean-Michel Abimbola|https://www.facebook.com/CultureBenin",
+  "facebook|Rose Kayi Mivedor|https://www.facebook.com/CommerceTogo",
+  "facebook|Egountchi Behanzin (Sylvain Afoua, LDNA)|https://www.facebook.com/EgountchiBehanzinOfficiel",
+  "facebook|Togo Matin|https://www.facebook.com/togomatin",
+  "facebook|Amnesty Togo|https://www.facebook.com/AmnestyTogo",
+  "facebook|Yunus Emre Enstitüsü|https://www.facebook.com/yeeDakar",
+  "facebook|Média Officiel Turc|https://www.facebook.com/TRTFrancais",
+  "facebook|Média Publique Allemand|https://www.facebook.com/DWfrancais"
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-22T01:17:54.167029+00:00"
+ "finished_at": "2026-12-22T21:16:55.285864+00:00"
 }
