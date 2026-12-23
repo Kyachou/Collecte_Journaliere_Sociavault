@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-22T19:20:03.884287+00:00",
+ "started_at": "2026-12-23T18:32:18.593378+00:00",
  "output_file": "raw_shard1.json",
  "done_targets": [
   "facebook|ORTM|https://www.facebook.com/ortmofficiel",
@@ -107,5 +107,5 @@
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-22T21:16:55.285864+00:00"
+ "finished_at": "2026-12-23T20:52:07.345446+00:00"
 }
