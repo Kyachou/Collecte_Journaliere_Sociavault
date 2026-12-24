@@ -78,6 +78,17 @@ PENDING_LOW_ENGAGEMENT_THRESHOLD = 5
 
 # --- NOUVEAU : seuil pour aller directement au raw JSON sans passer par le pending ---
 INITIAL_DIRECT_THRESHOLD = 10
+# Seuils propres à X (les comptes de médias reçoivent peu de réponses)
+TWITTER_DIRECT_THRESHOLD = 5        # > 5 réponses à la capture -> direct dans le raw JSON
+TWITTER_PENDING_KEEP_THRESHOLD = 2  # > 2 réponses à la revérification -> gardé (recheck_ok)
+
+
+def direct_threshold(platform):
+    return TWITTER_DIRECT_THRESHOLD if platform in ("twitter", "x") else INITIAL_DIRECT_THRESHOLD
+
+
+def keep_threshold(platform):
+    return TWITTER_PENDING_KEEP_THRESHOLD if platform in ("twitter", "x") else PENDING_LOW_ENGAGEMENT_THRESHOLD
 
 SCRIPT_START = time.time()
 
@@ -962,11 +973,28 @@ def detail_key_for(platform):
     return {"facebook": "post_details", "tiktok": "video_details"}.get(platform, "tweet_details")
 
 
-def fetch_comments_for(platform, post):
+def _young_at_capture(post, added_at, hours=6):
+    """Vrai si le post avait moins de `hours` h quand il a été mis en pending :
+    son compteur de réponses était alors pas encore représentatif."""
+    try:
+        created = get_post_date(post)
+        added = datetime.fromisoformat(added_at)
+        return created is not None and (added - created) < timedelta(hours=hours)
+    except Exception:
+        return False
+
+
+def fetch_comments_for(platform, post, recheck=False, added_at=None):
     if platform == "facebook":
         return get_all_facebook_comments(get_post_url(post))
     if platform == "tiktok":
-        if (post.get("commentCount") or 0) < TIKTOK_COMMENTS_MIN_COUNT:
+        declared = post.get("commentCount") or 0
+        if recheck:
+            # le compteur date de la capture (souvent quelques heures après la publication) :
+            # on revérifie si un commentaire existait déjà ou si la vidéo était toute récente
+            if declared < 1 and not _young_at_capture(post, added_at):
+                return []
+        elif declared < TIKTOK_COMMENTS_MIN_COUNT:
             return []
         return get_tiktok_comments(get_post_url(post))
     if platform in ("twitter", "x"):
@@ -976,7 +1004,12 @@ def fetch_comments_for(platform, post):
             or (post.get("legacy") or {}).get("reply_count")
             or 0
         )
-        if declared_replies < TWITTER_REPLIES_MIN_COUNT:
+        if recheck:
+            # compteur périmé : il date de la 1re capture. On revérifie si une réponse existait
+            # déjà ou si le tweet était tout récent à la capture (les réponses arrivent après).
+            if declared_replies < 1 and not _young_at_capture(post, added_at):
+                return []
+        elif declared_replies < TWITTER_REPLIES_MIN_COUNT:
             return []
         tweet_id = post.get("id")
         replies = get_tweet_replies(tweet_id)
@@ -1025,7 +1058,8 @@ def process_item(post, target_name, target_url, platform, pending, target_data):
     print(f"       {count} commentaire(s)/réponse(s) récupéré(s)")
     detail_key = detail_key_for(platform)
 
-    if count > INITIAL_DIRECT_THRESHOLD:
+    d_thr = direct_threshold(platform)
+    if count > d_thr:
         # Assez de commentaires dès la capture : direct dans le raw JSON, pas de pending.
         target_data["posts_collectes"].append({
             detail_key: post,
@@ -1033,11 +1067,11 @@ def process_item(post, target_name, target_url, platform, pending, target_data):
             "comments": comments,
             "recheck_status": "initial_direct"
         })
-        print(f"       >{INITIAL_DIRECT_THRESHOLD} commentaires → ajouté directement au raw JSON")
+        print(f"       >{d_thr} commentaires → ajouté directement au raw JSON")
     else:
         # Pas assez de commentaires : en attente d'une vérification UNIQUE au run suivant.
         add_to_pending(pending, post, target_name, platform, target_url, country_code)
-        print(f"       ≤{INITIAL_DIRECT_THRESHOLD} commentaires → mis en pending "
+        print(f"       ≤{d_thr} commentaires → mis en pending "
               f"(vérification unique au prochain run)")
     SEEN_POSTS[skey] = now_utc().isoformat()
     save_seen()
@@ -1123,7 +1157,7 @@ def process_pending(pending, corpus):
             continue
 
         print(f"    Vérification unique ({platform})")
-        comments = fetch_comments_for(platform, post)
+        comments = fetch_comments_for(platform, post, recheck=True, added_at=item.get("added_at"))
 
         if comments is None:
             print("    Echec reseau au recheck -- on reessaiera au prochain run, "
@@ -1137,11 +1171,12 @@ def process_pending(pending, corpus):
         # Toujours retiré du pending après cette vérification, gardé ou jeté.
         remove_from_pending(pending, pending_key(item))
 
-        if current_count > PENDING_LOW_ENGAGEMENT_THRESHOLD:
+        k_thr = keep_threshold(platform)
+        if current_count > k_thr:
             commit_pending_item_to_corpus(corpus, item, post, comments, current_count, status="recheck_ok")
-            print(f"    >{PENDING_LOW_ENGAGEMENT_THRESHOLD} commentaires → gardé, ajouté au raw JSON")
+            print(f"    >{k_thr} commentaires → gardé, ajouté au raw JSON")
         else:
-            print(f"    ≤{PENDING_LOW_ENGAGEMENT_THRESHOLD} commentaires → jeté (pas dans le raw JSON)")
+            print(f"    ≤{k_thr} commentaires → jeté (pas dans le raw JSON)")
 
         save_pending(pending)
         save_corpus(corpus)
