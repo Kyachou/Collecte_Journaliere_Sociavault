@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-26T20:59:02.091745+00:00",
+ "started_at": "2026-12-27T21:31:12.295900+00:00",
  "output_file": "raw_shard0.json",
  "done_targets": [
   "facebook|Seneweb|https://www.facebook.com/Senewebcom",
@@ -104,5 +104,5 @@
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-27T01:32:31.385088+00:00"
+ "finished_at": "2026-12-28T02:33:07.771319+00:00"
 }
