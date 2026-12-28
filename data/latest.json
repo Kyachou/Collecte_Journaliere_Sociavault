@@ -1,5 +1,15 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "Au Mali, un enseignant est poursuivi pour, notamment, « atteinte au crédit de l'État » après avoir commenté positivement, sur les réseaux sociaux, le droit de manifester en France",
+    "url": "https://x.com/RFIAfrique/status/2137599842113270153",
+    "published_at": "2026-12-28T18:04:16Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -8,6 +18,16 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "BF"
+    ],
+    "titre": "#BurkinaFaso plus de 25 attaques du JNIM contre les forces gouvernementales et les milices supplétives en une semaine View media View media View media View media 4 11 54 9",
+    "url": "https://x.com/SimNasr/status/2137599504128118863",
+    "published_at": "2026-12-28T18:04:16Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -75,20 +95,10 @@
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
-      "NE"
+      "BF"
     ],
-    "titre": "🇩🇿🇹🇩🇳🇪 La sécurité régionale au cœur de plusieurs rencontres de haut niveau entre l'Algérie, le Niger et le Tchad: ✅ le chef de la diplomatie algérienne Ahmed Attaf a eu à Alger des entretiens bilatér",
-    "url": "https://x.com/sputnik_afrique/status/2137270037970841879",
-    "published_at": "2026-12-27T20:04:46Z"
-  },
-  {
-    "media": "TRT Afrika Français",
-    "plateforme": "X",
-    "pays": [
-      "NE"
-    ],
-    "titre": "Le président tchadien a assuré que son pays poursuivrait les opérations contre les terroristes de Boko Haram après les affrontements survenus dans la zone de Ligui 3, dans la province du Lac, près de",
-    "url": "https://x.com/trtafrikaFR/status/2137111304724771013",
-    "published_at": "2026-12-27T09:04:46Z"
+    "titre": "\"Un an, sept mois et 16 jours\" sans menace terroriste: une ville burkinabè évoque les résultats palpables des efforts des Forces armées",
+    "url": "https://x.com/sputnik_afrique/status/2137632426058809636",
+    "published_at": "2026-12-28T20:04:16Z"
   }
 ]
