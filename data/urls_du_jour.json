@@ -1,15 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "Au Mali, un enseignant est poursuivi pour, notamment, « atteinte au crédit de l'État » après avoir commenté positivement, sur les réseaux sociaux, le droit de manifester en France",
-    "url": "https://x.com/RFIAfrique/status/2137599842113270153",
-    "published_at": "2026-12-28T18:04:16Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -25,9 +15,9 @@
     "pays": [
       "BF"
     ],
-    "titre": "#BurkinaFaso plus de 25 attaques du JNIM contre les forces gouvernementales et les milices supplétives en une semaine View media View media View media View media 4 11 54 9",
+    "titre": "#BurkinaFaso plus de 25 attaques du JNIM contre les forces gouvernementales et les milices supplétives en une semaine View media View media View media View media 9 14 103 19K",
     "url": "https://x.com/SimNasr/status/2137599504128118863",
-    "published_at": "2026-12-28T18:04:16Z"
+    "published_at": "2026-12-28T12:00:00Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -92,13 +82,13 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
-    "media": "Sputnik Afrique",
+    "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
-      "BF"
+      "SN"
     ],
-    "titre": "\"Un an, sept mois et 16 jours\" sans menace terroriste: une ville burkinabè évoque les résultats palpables des efforts des Forces armées",
-    "url": "https://x.com/sputnik_afrique/status/2137632426058809636",
-    "published_at": "2026-12-28T20:04:16Z"
+    "titre": "Le président de l’Aseemblée nationale du Sénégal, Ousmane Sonko, appelle l’exécutif sénégalais au respect des institutions et de la séparation des pouvoirs",
+    "url": "https://x.com/trtafrikaFR/status/2137971925590667340",
+    "published_at": "2026-12-29T18:04:44Z"
   }
 ]
