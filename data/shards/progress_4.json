@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-27T21:31:01.540636+00:00",
+ "started_at": "2026-12-29T01:10:51.284304+00:00",
  "output_file": "raw_shard4.json",
  "done_targets": [
   "facebook|Dakarbuzz|https://www.facebook.com/Dakarbuzz",
@@ -125,5 +125,5 @@
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-27T23:13:04.875674+00:00"
+ "finished_at": "2026-12-29T06:00:54.536346+00:00"
 }
