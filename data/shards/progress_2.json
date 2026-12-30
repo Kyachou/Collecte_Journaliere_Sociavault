@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-29T01:10:57.518346+00:00",
+ "started_at": "2026-12-29T22:47:26.110569+00:00",
  "output_file": "raw_shard2.json",
  "done_targets": [
   "facebook|Sonko Officiel|https://www.facebook.com/SonkoOfficiel",
@@ -106,5 +106,5 @@
  ],
  "pending_done": true,
  "complete": true,
- "finished_at": "2026-12-29T03:05:51.473395+00:00"
+ "finished_at": "2026-12-30T00:25:52.786543+00:00"
 }
