@@ -1,5 +1,25 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "L'ancien défenseur international sénégalais Omar Daf a été nommé à la tête de la sélection de la République du Congo, où il prend la suite du Français Claude Le Roy, dont il a été l'adjoint, a annoncé",
+    "url": "https://x.com/RFIAfrique/status/2138377773873856959",
+    "published_at": "2026-12-30T20:54:02Z"
+  },
+  {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "BF"
+    ],
+    "titre": "Au Burkina Faso, 22 personnes sont poursuivies pour « traite » humaine",
+    "url": "https://x.com/RFIAfrique/status/2138339683536904357",
+    "published_at": "2026-12-30T19:06:02Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -8,16 +28,6 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
-  },
-  {
-    "media": "Wassim Nasr",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "#BurkinaFaso plus de 25 attaques du JNIM contre les forces gouvernementales et les milices supplétives en une semaine View media View media View media View media 9 14 103 19K",
-    "url": "https://x.com/SimNasr/status/2137599504128118863",
-    "published_at": "2026-12-28T12:00:00Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -82,13 +92,53 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
+    "media": "RT en français",
+    "plateforme": "X",
+    "pays": [
+      "SN"
+    ],
+    "titre": "🇸🇳 Le #Sénégal franchit une nouvelle étape dans sa conquête spatiale Le gouvernement sénégalais a validé la mise en œuvre d'un projet de constellation satellitaire",
+    "url": "https://x.com/RTenfrancais/status/2138374565986242581",
+    "published_at": "2026-12-30T20:41:02Z"
+  },
+  {
+    "media": "RT en français",
+    "plateforme": "X",
+    "pays": [
+      "BF"
+    ],
+    "titre": "🇧🇫Au Burkina Faso, le devoir de mémoire prend une nouvelle dimension institutionnelle Ce 29 décembre une rencontre consacrée à la « Semaine du souvenir de l'esclavage et de la traite orientale et tran",
+    "url": "https://x.com/RTenfrancais/status/2138372052834799672",
+    "published_at": "2026-12-30T20:31:02Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "SputnikRadio | Attaque terroriste au Tchad: l'erreur de faire confiance à la France en matière de sécurité, selon Fousseynou Ouattara, représentant de la Défense malienne Sur cette question, il faut c",
+    "url": "https://x.com/sputnik_afrique/status/2138356953407484001",
+    "published_at": "2026-12-30T20:06:02Z"
+  },
+  {
+    "media": "Sputnik Afrique",
+    "plateforme": "X",
+    "pays": [
+      "NE"
+    ],
+    "titre": "Soutenu par une ONG nigéro-russe, le festival INKANDA met à l'honneur les jeunes artistes du Niger",
+    "url": "https://x.com/sputnik_afrique/status/2138349405828997528",
+    "published_at": "2026-12-30T19:06:02Z"
+  },
+  {
     "media": "TRT Afrika Français",
     "plateforme": "X",
     "pays": [
       "SN"
     ],
-    "titre": "Le président de l’Aseemblée nationale du Sénégal, Ousmane Sonko, appelle l’exécutif sénégalais au respect des institutions et de la séparation des pouvoirs",
-    "url": "https://x.com/trtafrikaFR/status/2137971925590667340",
-    "published_at": "2026-12-29T18:04:44Z"
+    "titre": "Le président de l’Assemblée nationale sénégalaise, Ousmane Sonko, est convoqué jeudi 31 décembre 2026 par l’Office national de lutte contre la fraude et la corruption (OFNAC) dans le cadre d’une enquê",
+    "url": "https://x.com/trtafrikaFR/status/2138289228291153990",
+    "published_at": "2026-12-30T15:06:02Z"
   }
 ]
