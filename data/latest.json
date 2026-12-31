@@ -1,25 +1,5 @@
 [
   {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "L'ancien défenseur international sénégalais Omar Daf a été nommé à la tête de la sélection de la République du Congo, où il prend la suite du Français Claude Le Roy, dont il a été l'adjoint, a annoncé",
-    "url": "https://x.com/RFIAfrique/status/2138377773873856959",
-    "published_at": "2026-12-30T20:54:02Z"
-  },
-  {
-    "media": "RFI Afrique",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "Au Burkina Faso, 22 personnes sont poursuivies pour « traite » humaine",
-    "url": "https://x.com/RFIAfrique/status/2138339683536904357",
-    "published_at": "2026-12-30T19:06:02Z"
-  },
-  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -92,53 +72,23 @@
     "published_at": "2026-07-13T12:00:00Z"
   },
   {
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "SN"
-    ],
-    "titre": "🇸🇳 Le #Sénégal franchit une nouvelle étape dans sa conquête spatiale Le gouvernement sénégalais a validé la mise en œuvre d'un projet de constellation satellitaire",
-    "url": "https://x.com/RTenfrancais/status/2138374565986242581",
-    "published_at": "2026-12-30T20:41:02Z"
-  },
-  {
-    "media": "RT en français",
-    "plateforme": "X",
-    "pays": [
-      "BF"
-    ],
-    "titre": "🇧🇫Au Burkina Faso, le devoir de mémoire prend une nouvelle dimension institutionnelle Ce 29 décembre une rencontre consacrée à la « Semaine du souvenir de l'esclavage et de la traite orientale et tran",
-    "url": "https://x.com/RTenfrancais/status/2138372052834799672",
-    "published_at": "2026-12-30T20:31:02Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "SputnikRadio | Attaque terroriste au Tchad: l'erreur de faire confiance à la France en matière de sécurité, selon Fousseynou Ouattara, représentant de la Défense malienne Sur cette question, il faut c",
-    "url": "https://x.com/sputnik_afrique/status/2138356953407484001",
-    "published_at": "2026-12-30T20:06:02Z"
-  },
-  {
     "media": "Sputnik Afrique",
     "plateforme": "X",
     "pays": [
       "NE"
     ],
-    "titre": "Soutenu par une ONG nigéro-russe, le festival INKANDA met à l'honneur les jeunes artistes du Niger",
-    "url": "https://x.com/sputnik_afrique/status/2138349405828997528",
-    "published_at": "2026-12-30T19:06:02Z"
+    "titre": "Au Niger, Niamey a clôturé son centenaire par un grand concert au stade municipal L’événement a réuni artistes, danseurs et habitants",
+    "url": "https://x.com/sputnik_afrique/status/2138719841049772402",
+    "published_at": "2026-12-31T20:06:29Z"
   },
   {
-    "media": "TRT Afrika Français",
+    "media": "Sputnik Africa",
     "plateforme": "X",
     "pays": [
-      "SN"
+      "ML"
     ],
-    "titre": "Le président de l’Assemblée nationale sénégalaise, Ousmane Sonko, est convoqué jeudi 31 décembre 2026 par l’Office national de lutte contre la fraude et la corruption (OFNAC) dans le cadre d’une enquê",
-    "url": "https://x.com/trtafrikaFR/status/2138289228291153990",
-    "published_at": "2026-12-30T15:06:02Z"
+    "titre": "🇲🇱 Malian Army Targets Terrorist Leaders & Equipment Over Past 48 Hours 📍Near Nampala: A strike destroyed a terrorist hideout, along with drones, motorcycles, and a camouflaged pickup truck used by th",
+    "url": "https://x.com/sputnik_africa/status/2138712292078518500",
+    "published_at": "2026-12-31T19:06:29Z"
   }
 ]
