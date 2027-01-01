@@ -1,5 +1,15 @@
 [
   {
+    "media": "RFI Afrique",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "Au Mali, 15 civils ont été tués, mardi 29 décembre, par une frappe de drone de l'armée dans la région de Ménaka",
+    "url": "https://x.com/RFIAfrique/status/2139094576182780188",
+    "published_at": "2027-01-01T20:22:30Z"
+  },
+  {
     "media": "Le Monde Afrique",
     "plateforme": "X",
     "pays": [
@@ -8,6 +18,26 @@
     "titre": "📽️ ENQUÊTE @LeMonde_Afrique | Massacre de Thiaroye : enquête vidéo sur la mort de dizaines de tirailleurs sénégalais, le 1ᵉʳ décembre 1944 « Le Monde » a pu croiser les rapports d’officiers et les rar",
     "url": "https://x.com/LeMonde_Afrique/status/1862194752545767878",
     "published_at": "2024-11-28T12:00:00Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "#Mali nouvelles frappes russes ce soir à TalKhandak",
+    "url": "https://x.com/SimNasr/status/2138755024427917578",
+    "published_at": "2026-12-31T22:06:30Z"
+  },
+  {
+    "media": "Wassim Nasr",
+    "plateforme": "X",
+    "pays": [
+      "ML"
+    ],
+    "titre": "View media +1 #Mali (1/2) JNIM dénonce la frappe avec 4 missiles air-sol depuis un Sukhoï contre le marché de TalKhandak lundi dernier «de l’armée d’occupation russe et de ses instruments maliens à l’",
+    "url": "https://x.com/SimNasr/status/2138259895006707727",
+    "published_at": "2026-12-30T12:00:00Z"
   },
   {
     "media": "Franklin Nyamsi",
@@ -70,25 +100,5 @@
     "titre": "#BurkinaFaso: #JNIM claimed to have assassinated defector Sadou, named as \"Saad Fada\" and described as a \"khariji [ISSP] commander",
     "url": "https://x.com/MENASTREAM/status/2076587629089378735",
     "published_at": "2026-07-13T12:00:00Z"
-  },
-  {
-    "media": "Sputnik Afrique",
-    "plateforme": "X",
-    "pays": [
-      "NE"
-    ],
-    "titre": "Au Niger, Niamey a clôturé son centenaire par un grand concert au stade municipal L’événement a réuni artistes, danseurs et habitants",
-    "url": "https://x.com/sputnik_afrique/status/2138719841049772402",
-    "published_at": "2026-12-31T20:06:29Z"
-  },
-  {
-    "media": "Sputnik Africa",
-    "plateforme": "X",
-    "pays": [
-      "ML"
-    ],
-    "titre": "🇲🇱 Malian Army Targets Terrorist Leaders & Equipment Over Past 48 Hours 📍Near Nampala: A strike destroyed a terrorist hideout, along with drones, motorcycles, and a camouflaged pickup truck used by th",
-    "url": "https://x.com/sputnik_africa/status/2138712292078518500",
-    "published_at": "2026-12-31T19:06:29Z"
   }
 ]
