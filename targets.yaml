@@ -2662,4 +2662,848 @@ targets:
     country_code: "INT"
     url: "https://www.facebook.com/trtafrikafr"
 
+  - name: "ARCEP Burkina Faso"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/arcepbf"
+
+  - name: "Alain Traoré (Alino Faso)"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/alino.faso"
+
+  - name: "Ambassade des États-Unis"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/U.S.EmbassyBF"
+
+  - name: "Armée de Terre BF"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/ArmeedeterreBF"
+
+  - name: "Assemblée Législative de Transition (ALT)"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/burkinafaso.assembleenationale"
+
+  - name: "Aujourd'hui au Faso"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/aujourd8aufaso"
+
+  - name: "Burkina Online"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/BurkinaOnLine"
+
+  - name: "CCI Burkina Faso"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/chambredecommerceduburkina"
+
+  - name: "Canal3 Burkina"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/Canal3Burkina"
+
+  - name: "Collectif syndical CGT-B"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/cscgtb"
+
+  - name: "EMGA Burkina"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/emgabf"
+
+  - name: "FESPACO"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/FESPACO.officiel"
+
+  - name: "Faso7"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/mediafaso7"
+
+  - name: "Floby"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/FlobyOfficiel"
+
+  - name: "Journal du Faso"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/Journaldufaso"
+
+  - name: "Kayawoto"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/kayawotoofficiel"
+
+  - name: "L'Observateur Paalga"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/lobspaalgaBF"
+
+  - name: "Le Balai Citoyen"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/CitoyenBalayeur"
+
+  - name: "Le Pays"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/editionslepays"
+
+  - name: "Minute.bf"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/Minuteofficiel"
+
+  - name: "Netafrique"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/100087059847904"
+
+  - name: "Radars Info Burkina"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/RadarsBF"
+
+  - name: "SIAO"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/SIAOVitrineArtisanat"
+
+  - name: "Serge Gnaniodem Poda"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/mcia.burkina"
+
+  - name: "Studio Yafa"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/StudioYafaBurkina"
+
+  - name: "Wakat Séra"
+    platform: "facebook"
+    country_code: "BF"
+    url: "https://www.facebook.com/wakatsera"
+
+  - name: "Amnesty Bénin"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/AmnestyBenin"
+
+  - name: "Angélique Kidjo"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/AngeliqueKidjo"
+
+  - name: "Union européenne au Bénin"
+    platform: "facebook"
+    country_code: "BJ"
+    url: "https://www.facebook.com/EUbenin"
+
+  - name: "FACI (Forces armées)"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/PageofficielleFACI"
+
+  - name: "Indigo Côte d'Ivoire"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/IndigoCoteDIvoire"
+
+  - name: "Radio Côte d'Ivoire"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/radiocotedivoire"
+
+  - name: "Tiken Jah Fakoly"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/TikenJahFakolyOfficiel"
+
+  - name: "Union européenne en Côte d'Ivoire"
+    platform: "facebook"
+    country_code: "CI"
+    url: "https://www.facebook.com/EUIvoryCoast"
+
+  - name: "CGTN Français"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/CGTNFrancais"
+
+  - name: "France 24"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/FRANCE24"
+
+  - name: "VOA Afrique (Voix de l'Amérique)"
+    platform: "facebook"
+    country_code: "INT"
+    url: "https://www.facebook.com/VOAAfrique"
+
+  - name: "AMDH"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/AMDHMali"
+
+  - name: "Iba One"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/IbaOneOfficiel"
+
+  - name: "aBamako"
+    platform: "facebook"
+    country_code: "ML"
+    url: "https://www.facebook.com/abamakocom"
+
+  - name: "Amnesty International Sénégal"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/AmnestySenegal"
+
+  - name: "PressAfrik"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/pressafrik"
+
+  - name: "Union européenne au Sénégal"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/duesenegal"
+
+  - name: "Walf (Walfadjri)"
+    platform: "facebook"
+    country_code: "SN"
+    url: "https://www.facebook.com/walfadjri"
+
+  - name: "Santrinos Raphael"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/santrinosraphael"
+
+  - name: "Toofan"
+    platform: "facebook"
+    country_code: "TG"
+    url: "https://www.facebook.com/toofanofficiel"
+
+  - name: "African Initiative"
+    platform: "tiktok"
+    country_code: "BF"
+    url: "https://www.tiktok.com/@african.initiative"   # réservé Desks habilités
+
+  - name: "Ernest TV"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@ernest_tv"
+
+  - name: "Ery"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@ery133"
+
+  - name: "Fanicko"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@fanickoofficiel"
+
+  - name: "Fanta Jolie Mousso"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@fantajoliemousso"
+
+  - name: "Habib Ahandessi"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@habib.ahandessi1"
+
+  - name: "Lachichi Oyono"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@lachichi775"
+
+  - name: "Régie Boyzz'er"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@regieboyzzer"
+
+  - name: "Vodun Days"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@vodundays"
+
+  - name: "Yénalia Lédémin"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@yenalia20"
+
+  - name: "Éric le Chinois"
+    platform: "tiktok"
+    country_code: "BJ"
+    url: "https://www.tiktok.com/@mamanmiraofficiel"
+
+  - name: "Apoutchou National"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@apoutchou_national1"
+
+  - name: "Bovann"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@bovann"
+
+  - name: "Emma Lohoues"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@emmalohoues"
+
+  - name: "Madara Dusal"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@real_madara_dusal"
+
+  - name: "Pulse Côte d'Ivoire"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@pulsecotedivoire"
+
+  - name: "Swaanty"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@swaantyofficiel"
+
+  - name: "Teknoush"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@teknoushhh"
+
+  - name: "Tiken Jah Fakoly"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@tikenjahfakolyofficiel"
+
+  - name: "Willy Dumbo"
+    platform: "tiktok"
+    country_code: "CI"
+    url: "https://www.tiktok.com/@willydumbo"
+
+  - name: "France 24"
+    platform: "tiktok"
+    country_code: "INT"
+    url: "https://www.tiktok.com/@france24"
+
+  - name: "Média Publique Allemand"
+    platform: "tiktok"
+    country_code: "INT"
+    url: "https://www.tiktok.com/@dw_afrique"
+
+  - name: "RFI Afrique"
+    platform: "tiktok"
+    country_code: "INT"
+    url: "https://www.tiktok.com/@rfi"
+
+  - name: "TRT Afrika Français"
+    platform: "tiktok"
+    country_code: "INT"
+    url: "https://www.tiktok.com/@trtafrikafr"
+
+  - name: "Alliance des États du Sahel (AES Info)"
+    platform: "tiktok"
+    country_code: "ML"
+    url: "https://www.tiktok.com/@aes_infos"   # réservé Desks habilités
+
+  - name: "Belebele Chizy"
+    platform: "tiktok"
+    country_code: "ML"
+    url: "https://www.tiktok.com/@belebelechizy223"
+
+  - name: "Marichy Lajoie"
+    platform: "tiktok"
+    country_code: "ML"
+    url: "https://www.tiktok.com/@marichylajoie"
+
+  - name: "Djamilou Ozil"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@djamilouozil2"
+
+  - name: "Dr Boubé"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@boube_niger"
+
+  - name: "Dri.six9"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@dri.six9"
+
+  - name: "Ibrahim Maï Micro"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@ibrahimmaimicro"
+
+  - name: "Moussa Micro"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@moussa_micro"
+
+  - name: "Moussa Yaro"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@moussayaro227"
+
+  - name: "ONG Ensemble Main dans la Main Niger-Russie (EMMNR)"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@ong_emmnr"   # réservé Desks habilités
+
+  - name: "Ousmane Majo"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@ousmanemajo3"
+
+  - name: "Rakiya Moussa Poussi"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@rakiyamoussa3"
+
+  - name: "Wanousky"
+    platform: "tiktok"
+    country_code: "NE"
+    url: "https://www.tiktok.com/@wanousky"
+
+  - name: "Diop no stress"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@diopnostress1"
+
+  - name: "Fah Aidara"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@fah_aidara"
+
+  - name: "Fallou et ses vidéos"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@fallu_etsesvideos"
+
+  - name: "Fatou Ndiaye"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@fatou_ndiaye_sn"
+
+  - name: "Latzo Dozé"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@latzodoze1"
+
+  - name: "Macdi"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@macdi_cc"
+
+  - name: "Mia Guisse"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@miaguisse"
+
+  - name: "Ndiaye Lo"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@ndiayeloofficiel"
+
+  - name: "SeneNews"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@senenews"
+
+  - name: "Senego"
+    platform: "tiktok"
+    country_code: "SN"
+    url: "https://www.tiktok.com/@senego.com"
+
+  - name: "ARCEP Burkina Faso (X @arcepburkina)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/arcepburkina"
+
+  - name: "Ambassade des États-Unis (X @usembassyouaga)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/usembassyouaga"
+
+  - name: "Apollinaire Joachim Kyélem de Tambèla (X @primaturefaso)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/primaturefaso"
+
+  - name: "Bassanolba Bazié (X @BassolmaB)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/BassolmaB"
+
+  - name: "Confédération des États du Sahel (AES) (X @AesEtats)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/AesEtats"
+
+  - name: "Jean Emmanuel Ouédraogo (X @sigbf)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/sigbf"
+
+  - name: "Journal du Faso (X @JD_Faso)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/JD_Faso"
+
+  - name: "Karamoko Jean-Marie Traoré (X @BurkinaMae)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/BurkinaMae"
+
+  - name: "Lamine Niang / Ibrahima Maïga (X @ibrahimamaiga)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/ibrahimamaiga"
+
+  - name: "Le Balai Citoyen (X @BalaiCitoyen)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/BalaiCitoyen"
+
+  - name: "Le Pays (X @editionslepays)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/editionslepays"
+
+  - name: "Me Bénéwendé Sankara (X @BenewendeS)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/BenewendeS"
+
+  - name: "Minute.bf (X @minute_bf)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/minute_bf"
+
+  - name: "Naïm Touré (X @abousaib)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/abousaib"
+
+  - name: "Netafrique (X @netafriquenet)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/netafriquenet"
+
+  - name: "Newton Ahmed Barry (X @newtonahmed)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/newtonahmed"
+
+  - name: "Omega Médias (Radio Omega) (X @radiosomega)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/radiosomega"
+
+  - name: "RTB (RTB1 / RTB2 / RTB Zénith) (X @rtburkina)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/rtburkina"
+
+  - name: "Sidwaya (X @ESidwaya)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/ESidwaya"
+
+  - name: "Sputnik Afrique (X @sputnik_afrique)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/sputnik_afrique"
+
+  - name: "Studio Yafa (X @StudioYafa)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/StudioYafa"
+
+  - name: "Union européenne au Burkina Faso (X @UE_BURKINA)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/UE_BURKINA"
+
+  - name: "Wakat Séra (X @WakatSera)"
+    platform: "twitter"
+    country_code: "BF"
+    url: "https://x.com/WakatSera"
+
+  - name: "24 Heures au Bénin (X @24haubenin)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/24haubenin"
+
+  - name: "Amnesty Bénin (X @AmnestyBenin)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/AmnestyBenin"
+
+  - name: "Angélique Kidjo (X @angeliquekidjo)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/angeliquekidjo"
+
+  - name: "Gouvernement du Bénin (X @gouvbenin)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/gouvbenin"
+
+  - name: "La Nouvelle Tribune (X @LNTribune)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/LNTribune"
+
+  - name: "Union européenne au Bénin (X @UEauBenin)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/UEauBenin"
+
+  - name: "Vodun Days (X @vodundays)"
+    platform: "twitter"
+    country_code: "BJ"
+    url: "https://x.com/vodundays"
+
+  - name: "A'Salfo (Magic System) (X @asalfo)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/asalfo"
+
+  - name: "AIP (X @aip_agencepress)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/aip_agencepress"
+
+  - name: "Afrique sur 7 (X @afriquesur7)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/afriquesur7"
+
+  - name: "Amnesty Côte d'Ivoire (X @AmnestyCI)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/AmnestyCI"
+
+  - name: "CGECI (X @Cgeci_Officiel)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/Cgeci_Officiel"
+
+  - name: "Connectionivoirienne (X @connectionivoir)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/connectionivoir"
+
+  - name: "FEMUA (X @FEMUAOfficiel)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/FEMUAOfficiel"
+
+  - name: "Hubert Oulaye (X @HubertOulaye)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/HubertOulaye"
+
+  - name: "Life TV (X @lifetvci)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/lifetvci"
+
+  - name: "NCI (X @NCI_Television)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/NCI_Television"
+
+  - name: "RTI 1 / RTI 2 / RTI Info (X @RTI_info)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/RTI_info"
+
+  - name: "Union européenne en Côte d'Ivoire (X @UEenCI)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/UEenCI"
+
+  - name: "Yeclo (X @ComYeclo)"
+    platform: "twitter"
+    country_code: "CI"
+    url: "https://x.com/ComYeclo"
+
+  - name: "CGTN Français / Radio Chine Internationale (RCI) (X @CGTNFrancais)"
+    platform: "twitter"
+    country_code: "INT"
+    url: "https://x.com/CGTNFrancais"
+
+  - name: "France 24 (X @FRANCE24)"
+    platform: "twitter"
+    country_code: "INT"
+    url: "https://x.com/FRANCE24"
+
+  - name: "Alliance des États du Sahel (AES Info) (X @AESInfos)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/AESInfos"   # réservé Desks habilités
+
+  - name: "Kémi Séba (X @KemiSeba1)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/KemiSeba1"   # réservé Desks habilités
+
+  - name: "Mali Actu (X @maliactu)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/maliactu"
+
+  - name: "Nathalie Yamb (X @nath_yamb)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/nath_yamb"   # réservé Desks habilités
+
+  - name: "ORTM Mali (X @ORTM_Mali)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/ORTM_Mali"
+
+  - name: "Présidence de la Transition (X @PresidenceMali)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/PresidenceMali"
+
+  - name: "Sahélien (X @saheliens)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/saheliens"
+
+  - name: "Studio Tamani (X @StudioTamani)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/StudioTamani"
+
+  - name: "Union européenne au Mali (X @UEauMali)"
+    platform: "twitter"
+    country_code: "ML"
+    url: "https://x.com/UEauMali"
+
+  - name: "Niger Inter (X @NigerInter)"
+    platform: "twitter"
+    country_code: "NE"
+    url: "https://x.com/NigerInter"
+
+  - name: "ONG Ensemble Main dans la Main Niger-Russie (EMMNR) (X @EmmnrO21000)"
+    platform: "twitter"
+    country_code: "NE"
+    url: "https://x.com/EmmnrO21000"   # réservé Desks habilités
+
+  - name: "Studio Kalangou (X @studio_kalangou)"
+    platform: "twitter"
+    country_code: "NE"
+    url: "https://x.com/studio_kalangou"
+
+  - name: "APIX (X @APIXSAofficiel)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/APIXSAofficiel"
+
+  - name: "APS (X @APS_Senegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/APS_Senegal"
+
+  - name: "AfricTivistes (X @africtivistes)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/africtivistes"
+
+  - name: "Amnesty International Sénégal (X @AmnestySenegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/AmnestySenegal"
+
+  - name: "Armée sénégalaise (DIRPA) (X @CHEFDIRPA)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/CHEFDIRPA"
+
+  - name: "Biennale de Dakar (X @Dak_Artbiennale)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/Dak_Artbiennale"
+
+  - name: "E-Media (X @emediasn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/emediasn"
+
+  - name: "Gendarmerie nationale (X @gendarmeriena18)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/gendarmeriena18"
+
+  - name: "Le Soleil (X @LeSoleilonline)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/LeSoleilonline"
+
+  - name: "Police nationale (X @PoliceNationSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/PoliceNationSN"
+
+  - name: "PressAfrik (X @pressafrik)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/pressafrik"
+
+  - name: "SeneNews (X @senenews)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/senenews"
+
+  - name: "Senego (X @senego)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/senego"
+
+  - name: "Union européenne au Sénégal (X @UEauSenegal)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/UEauSenegal"
+
+  - name: "Walf (Walfadjri) (X @walfadjrisn)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/walfadjrisn"
+
+  - name: "Youssou Ndour (X @YoussouNdourSN)"
+    platform: "twitter"
+    country_code: "SN"
+    url: "https://x.com/YoussouNdourSN"
+
+  - name: "Farida Nabourema (X @farida_n)"
+    platform: "twitter"
+    country_code: "TG"
+    url: "https://x.com/farida_n"
+
+  - name: "L-FRII (X @LfriiMedia)"
+    platform: "twitter"
+    country_code: "TG"
+    url: "https://x.com/LfriiMedia"
+
+  - name: "Union européenne au Togo (X @AmbUETogo)"
+    platform: "twitter"
+    country_code: "TG"
+    url: "https://x.com/AmbUETogo"
 
