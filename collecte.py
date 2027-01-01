@@ -257,6 +257,8 @@ def load_progress():
 
 def save_progress(progress):
     os.makedirs(DATA_DIR, exist_ok=True)
+    if SHARD_MODE:
+        progress["shard_count"] = SHARD_COUNT   # repère : répartition dans laquelle cet état a été écrit
     with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
         json.dump(progress, f, ensure_ascii=False, indent=1)
 
@@ -1330,6 +1332,47 @@ def main():
         SEEN_FILE = os.path.join(SHARD_DIR, f"seen_{SHARD_INDEX}.json")
         PROGRESS_FILE = os.path.join(SHARD_DIR, f"progress_{SHARD_INDEX}.json")
         shard_output = os.path.join(SHARD_DIR, f"raw_shard{SHARD_INDEX}.json")
+        # CHANGEMENT DU NOMBRE DE MORCEAUX (ex. 5 -> 7) : la répartition par hash change, donc la plupart des
+        # cibles changent de morceau. On reprend alors l'état de TOUS les anciens morceaux :
+        #  - posts déjà vus : l'ensemble complet (anti-doublons conservé) ;
+        #  - pending : seulement les posts des cibles de CE morceau.
+        import glob
+        try:
+            with open(os.path.join(SHARD_DIR, f"progress_{SHARD_INDEX}.json"), "r", encoding="utf-8") as f:
+                _stamp = json.load(f).get("shard_count")
+        except Exception:
+            _stamp = None
+        _others = [p for p in glob.glob(os.path.join(SHARD_DIR, "seen_*.json"))
+                   if os.path.basename(p) != f"seen_{SHARD_INDEX}.json"]
+        if _stamp is not None and _stamp != SHARD_COUNT or (_stamp is None and _others):
+            print(f" Répartition modifiée ({_stamp} -> {SHARD_COUNT} morceaux) : reprise de l'état de tous les anciens morceaux.")
+            _seen_all, _pend_all, _pk = {}, [], set()
+            for p in sorted(glob.glob(os.path.join(SHARD_DIR, "seen_*.json"))):
+                try:
+                    with open(p, "r", encoding="utf-8") as f:
+                        d = json.load(f)
+                    for k, v in (d.items() if isinstance(d, dict) else []):
+                        if k not in _seen_all or str(v) > str(_seen_all[k]):
+                            _seen_all[k] = v
+                except Exception as e:
+                    print(f"   {os.path.basename(p)} illisible ({e})")
+            for p in sorted(glob.glob(os.path.join(SHARD_DIR, "pending_*.json"))):
+                try:
+                    with open(p, "r", encoding="utf-8") as f:
+                        d = json.load(f)
+                    for it in (d if isinstance(d, list) else []):
+                        key = (str(it.get("target_name")), str(it.get("platform", "")).lower())
+                        pk = (key, pending_key(it))
+                        if key in my_keys and pk not in _pk:
+                            _pk.add(pk)
+                            _pend_all.append(it)
+                except Exception as e:
+                    print(f"   {os.path.basename(p)} illisible ({e})")
+            with open(os.path.join(SHARD_DIR, f"seen_{SHARD_INDEX}.json"), "w", encoding="utf-8") as f:
+                json.dump(_seen_all, f, ensure_ascii=False, indent=1)
+            with open(os.path.join(SHARD_DIR, f"pending_{SHARD_INDEX}.json"), "w", encoding="utf-8") as f:
+                json.dump(_pend_all, f, ensure_ascii=False, indent=2)
+            print(f"   {len(_seen_all)} post(s) déjà vus repris, {len(_pend_all)} post(s) en pending pour ce morceau.")
         # 1er passage : on reprend l'ancien état commun (anti-doublons complet, pending de MES cibles)
         if not os.path.exists(SEEN_FILE) and os.path.exists(old_seen):
             import shutil
