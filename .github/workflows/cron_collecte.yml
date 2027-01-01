@@ -2,14 +2,14 @@ name: Collecte Sociavault quotidienne
 
 on:
   schedule:
-    # 21h00 UTC = 22h00 à Paris en hiver 
-    - cron: "17 17 * * *"
+    # 16h00 UTC = 16h00 à Paris en hiver 
+    - cron: "17 16 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# 5 jobs "collecte" lancés EN MÊME TEMPS : chacun traite 1 cible sur 5 (max 5h20), puis un job "fusion"
+# 7 jobs "collecte" lancés EN MÊME TEMPS : chacun traite 1 cible sur 5 (max 5h20), puis un job "fusion"
 # rassemble tout dans UN SEUL fichier sociavault_raw...json, l'envoie sur Drive et le pousse dans le repo.
 jobs:
   collecte:
@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false          # un morceau qui plante n'arrête pas les autres
       matrix:
-        shard: [0, 1, 2, 3, 4]
+        shard: [0, 1, 2, 3, 4, 5, 6]
     steps:
       - name: Récupérer le code et les données
         uses: actions/checkout@v4
@@ -33,12 +33,12 @@ jobs:
       - name: Installer les dépendances
         run: pip install -r requirements.txt
 
-      - name: Lancer la collecte (morceau ${{ matrix.shard }} / 5)
+      - name: Lancer la collecte (morceau ${{ matrix.shard }} / 7)
         timeout-minutes: 335     # le script s'arrête de lui-même à 5h20
         continue-on-error: true
         env:
           SOCIAVAULT_API_KEY: ${{ secrets.SOCIAVAULT_API_KEY }}
-          SHARD_COUNT: "5"
+          SHARD_COUNT: "7"
           SHARD_INDEX: ${{ matrix.shard }}
         run: python collecte.py
 
@@ -57,7 +57,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/shards/pending_${{ matrix.shard }}.json data/shards/seen_${{ matrix.shard }}.json data/shards/progress_${{ matrix.shard }}.json || true
-          git diff --quiet --cached || git commit -m "Etat morceau ${{ matrix.shard }}/5 du $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git diff --quiet --cached || git commit -m "Etat morceau ${{ matrix.shard }}/7 du $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && break
             echo "Push échoué (essai $i/5), nouvelle tentative..."; sleep $((RANDOM % 15 + 5))
@@ -90,7 +90,7 @@ jobs:
           merge-multiple: true
 
       - name: Fusionner en un seul fichier
-        run: python merge_shards.py data/shards_in 5
+        run: python merge_shards.py data/shards_in 7
 
       - name: Uploader le corpus vers Google Drive
         if: always()
